@@ -276,6 +276,7 @@ button, input, select { font: inherit; color: inherit; }
 .site-footer h2 { font-size: 0.9rem; margin: 0 0 6px; color: var(--ink); }
 .site-footer ul { margin: 0; padding-left: 18px; }
 .site-footer li { margin: 3px 0; }
+.site-footer .how-link { margin: 10px 0 0; font-size: 0.9rem; font-weight: 600; }
 
 /* ---------- small screens ---------- */
 @media (max-width: 900px) {

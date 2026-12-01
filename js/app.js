@@ -688,7 +688,8 @@
       items.map(function (s, i) {
         if (i === 0) return '<li>' + esc(s) + ' <a href="' + esc(m.source_url) + '" target="_blank" rel="noopener">' + esc(m.source_url) + '</a></li>';
         return '<li>' + esc(s) + '</li>';
-      }).join('') + '</ul>';
+      }).join('') + '</ul>' +
+      '<p class="how-link"><a href="how-claude-built-this.html" lang="en">' + esc(t('footerHow')) + '</a></p>';
   }
 
   /* ---------- URL (#m=2&s=avg&r=...) ---------- */

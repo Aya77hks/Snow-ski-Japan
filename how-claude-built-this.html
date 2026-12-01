@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Claude Built This | Japan Ski Snow Map</title>
+<meta name="description" content="AI statement for the Japan Ski Snow Map: software tools, key prompts (translated from Japanese), and how accuracy and usability were verified.">
+<style>
+  @page { size: letter; margin: 0.5in 0.65in; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #111; font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; font-size: 9.6pt; line-height: 1.36; background: #fff; }
+  .page { max-width: 7.1in; margin: 0 auto; }
+  h1 { font-size: 17pt; margin: 0 0 2pt; line-height: 1.2; }
+  .sub { color: #555; margin: 0 0 8pt; font-size: 9.5pt; }
+  .intro { margin: 0 0 4pt; }
+  h2 { font-size: 11.5pt; margin: 11pt 0 4pt; padding-bottom: 2pt; border-bottom: 1.2pt solid #2a78d6; }
+  h3 { font-size: 10pt; margin: 6pt 0 2pt; }
+  ul { margin: 2pt 0 0; padding-left: 15pt; }
+  li { margin: 1.5pt 0; }
+  p { margin: 0 0 4pt; }
+  .note { color: #555; font-size: 9pt; margin-bottom: 6pt; }
+  .ex { margin: 0 0 5pt; break-inside: avoid; }
+  .ex .head { font-weight: 700; font-size: 9.5pt; margin: 0 0 2pt; }
+  .ex .head span { color: #1c5cab; }
+  .me { border-left: 2.5pt solid #2a78d6; background: #f3f6fb; padding: 4pt 8pt; margin: 0 0 3pt; border-radius: 0 4pt 4pt 0; }
+  .me p { margin: 0 0 2.5pt; }
+  .me p:last-child { margin-bottom: 0; }
+  .me b { font-weight: 600; }
+  .claude { padding-left: 10.5pt; font-size: 9.5pt; color: #333; }
+  .claude b { color: #111; }
+  .lim { margin-top: 8pt; font-size: 9.5pt; color: #333; }
+  /* 画面で見るとき (印刷・PDF はここより上の設定のまま) */
+  .nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin: 0 0 14px; font-size: 14px; }
+  .nav a { color: #1c5cab; }
+  @media screen {
+    body { font-size: 15px; line-height: 1.55; background: #f9f9f7; }
+    .page { max-width: 780px; padding: 20px 20px 48px; background: #fff; min-height: 100vh; }
+    h1 { font-size: 26px; }
+    .sub { font-size: 14px; }
+    h2 { font-size: 18px; margin-top: 26px; }
+    h3 { font-size: 15px; }
+    .note, .claude, .lim, .ex .head { font-size: 14px; }
+  }
+  @media screen and (max-width: 600px) {
+    .page { padding: 14px 16px 40px; }
+    h1 { font-size: 22px; }
+  }
+  @media print { .nav { display: none; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <nav class="nav" aria-label="Page links"><a href="index.html">← Back to the map</a><a href="AI_statement.pdf">Download as PDF</a></nav>
+  <h1>How Claude Built This — AI Statement</h1>
+  <p class="sub">Japan Ski Snow Map · DPI-851M Data &amp; Information Visualization · Built with Claude (Anthropic), November 30, 2026</p>
+  <p class="intro">I set the goals, audience, data rules and design requirements, and approved each step. Claude proposed the plan, wrote all code and data scripts, collected the ski resort facts, and tested the site.</p>
+
+  <h2>1. Software tools</h2>
+  <ul>
+    <li><b>Claude Code</b> (Claude desktop app, model Claude Opus 5.5): planning, all code and data scripts, and testing in its built-in browser. Ski resort research ran on five sub-agents in parallel.</li>
+    <li><b>Windows PowerShell 5.1</b>: scripts to download the JMA data and turn it into the site's data files.</li>
+    <li><b>HTML, CSS and JavaScript</b> with <b>Leaflet 1.9.4</b> (map), <b>Chart.js 4.4.1</b> (line charts) and <b>GSI map tiles</b>, as a static site hosted on <b>GitHub Pages</b>.</li>
+    <li><b>Data:</b> Japan Meteorological Agency (JMA) historical weather data (monthly maximum snow depth, 393 stations, 1996/97–2025/26); official websites of 30 ski resorts (289 pages); GSI address search and OpenStreetMap for resort locations.</li>
+  </ul>
+
+  <h2>2. Key prompts</h2>
+  <p class="note">All exchanges from November 30, 2026, translated from Japanese. My prompts are given in full; Claude's replies are summarized.</p>
+
+  <div class="ex">
+    <p class="head"><span>1</span> · The initial brief</p>
+    <div class="me">
+      <p>I want to make an interactive visualization that helps ski travelers in Japan find "when and where there is a lot of snow." It's a university assignment, and being intuitive and easy to use is part of the grade.</p>
+      <p><b>Purpose and audience:</b> people who want to go skiing or snowboarding but can't decide when or where. Questions to answer: "Which regions have the most snow in month X?" and "How much does this location change from year to year?"</p>
+      <p><b>Data:</b> use the snow depth in JMA's "Historical Weather Data" (by month and by year, for stations nationwide). Do not guess or make up numbers. If you can't get the data, tell me which data to download by hand and how. Show the data source and retrieval date on the screen.</p>
+      <p><b>What to build first:</b> stations on a map of Japan, with snow depth shown by circle size and color; a slider to choose the month (December–April); clicking a station shows a year-by-year line chart; hovering shows the station name and value; a legend.</p>
+      <p><b>Technical:</b> a static site with no server (HTML/CSS/JavaScript), to be published on GitHub Pages later; a layout that works on smartphones; display language [Japanese / English].</p>
+      <p><b>Process:</b> (1) Don't write code yet. Propose a plan for getting the data, the screen layout and the libraries, and ask me about anything unclear. (2) Implement after I approve. (3) Summarize my instructions in PROMPTS.md for the AI statement.</p>
+    </div>
+    <p class="claude"><b>Claude:</b> Checked the JMA download tool first and found that its monthly snow data is the monthly <i>maximum</i> depth (there is no monthly average). Proposed using it with a 30-season average, no scraping (JMA asks users to avoid heavy automated access), and a note that stations are in towns and valleys rather than on slopes. Proposed a map + side panel layout with Leaflet and Chart.js, and asked four questions.</p>
+  </div>
+
+  <div class="ex">
+    <p class="head"><span>2</span> · Answering Claude's questions</p>
+    <div class="me"><p>I'll answer the questions first.</p></div>
+    <p class="claude"><b>Claude:</b> Showed the questions as options. I chose: a Japanese/English toggle; the multi-season average with a menu for single seasons; the last 30 seasons; Claude downloads the data, asking me before each download.</p>
+  </div>
+
+  <div class="ex">
+    <p class="head"><span>3</span> · Adding ski resorts</p>
+    <div class="me"><p>Based on the past snow data, I want it to show not only the recommended regions for each time of year but also the names of specific ski resorts there. It would be even better if it could show how many courses are open at that resort on average. When you click a specific ski resort, I want it to show how many courses it has, the ratio of beginner/intermediate/advanced courses, the ratio of skiers to snowboarders, the price of a 1-day lift pass, how to get there from Tokyo, the operating hours, and whether there is night skiing.</p></div>
+    <p class="claude"><b>Claude:</b> Said most items are on official resort websites, but the skier/snowboarder ratio and average open courses are generally not published, so it would not invent them. It proposed substitutes (whether snowboarding is allowed; the operating season, which also keeps closed resorts out of the recommendations), ranking by snow at the nearest JMA station labelled as not on-slope snow, and about 30 resorts for my approval.</p>
+  </div>
+
+  <div class="ex">
+    <p class="head"><span>4</span> · Approving the plan</p>
+    <div class="me"><p>Go ahead with the recommended options.</p></div>
+    <p class="claude"><b>Claude:</b> Worked out how the JMA tool sends requests, found that all 393 stations fit in one request, and asked for permission to download and for approval of a 30-resort list.</p>
+  </div>
+
+  <div class="ex">
+    <p class="head"><span>5</span> · Permission and resort list</p>
+    <div class="me"><p>OK to download. Proceed with these 30 resorts.</p></div>
+    <p class="claude"><b>Claude:</b> Downloaded and processed the data; five sub-agents collected resort facts from official sites only (a source URL for every value, blank if unpublished); then built and tested the site. It reported renamed resorts, unpublished values and inconsistent lift prices, and asked whether to show all prices as ranges.</p>
+  </div>
+
+  <div class="ex">
+    <p class="head"><span>6</span> · One rule for lift pass prices</p>
+    <div class="me"><p>Make them consistent as ranges.</p></div>
+    <p class="claude"><b>Claude:</b> Applied one rule to all 30 resorts: the lowest to highest regular adult 1-day price at the ticket window, with web, early-bird and member discounts excluded. It recorded the basis for each resort.</p>
+  </div>
+
+  <h2>3. How I verified accuracy and usability</h2>
+  <h3>Accuracy</h3>
+  <ul>
+    <li><b>Real data only:</b> every snow value comes from JMA. The site uses only values JMA flags as normal or quasi-normal; missing values stay blank, with no interpolation. Averages are shown only for stations with at least 10 seasons of data.</li>
+    <li><b>Built-in checks:</b> the processing script stops if JMA's data columns don't match the station list. All 393 stations matched.</li>
+    <li><b>Spot checks against known events:</b> Tokyo 27 cm in February 2014 (a month of heavy snowstorms); Sukayu 566 cm in February 2013 (a widely reported record); Naha 0 cm in every season.</li>
+    <li><b>Resort facts:</b> taken from official sites only, with the source URL shown for each value. Automated checks confirmed that difficulty shares sum to about 100%, the lowest price is not above the highest, opening comes before closing, and every resort has a location. Two location errors were found this way and fixed. Four renamed resorts are shown under their current names.</li>
+  </ul>
+  <h3>Usability</h3>
+  <ul>
+    <li><b>Browser testing</b> at desktop and phone width, in Japanese and English, in light and dark mode.</li>
+    <li><b>Problems found and fixed:</b> circles overlapping at the nationwide view (they now scale with the zoom), the phone map not showing all of Japan, a cramped legend and season menu, and overcrowded resort cards (the long notes are now collapsible).</li>
+    <li><b>Design for clarity:</b> snow depth shown by both circle size and color, with a five-band legend; a ranked "resorts for this month" list; data gaps left visible; a table view for each chart.</li>
+  </ul>
+  <p class="lim"><b>Limitations:</b> JMA stations are mostly in towns and valleys, so they show regional snow, not slope conditions. Resort prices and dates are for 2026/27 as published on November 30, 2026.</p>
+</div>
+</body>
+</html>

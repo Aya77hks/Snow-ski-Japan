@@ -46,6 +46,8 @@ scripts/build_data.ps1                             raw → data/snow.json
 scripts/build_resorts.ps1                          raw/resorts → data/resorts.json(位置の変換を含む)
 scripts/serve.ps1                                  手元で確認するための簡易サーバー
 PROMPTS.md                                         AI への指示の記録(課題の AI statement 用)
+how-claude-built-this.html                         AI statement(地図ページのフッターからリンク。印刷すると PDF と同じ2ページ)
+AI_statement.pdf                                   上のページを PDF にしたもの(ページ内からダウンロードできる)
 ```
 
 ## 手元で動かす(Windows PowerShell 5.1)

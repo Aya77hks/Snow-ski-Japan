@@ -121,7 +121,8 @@ window.I18N = {
     footerTicket: 'リフト1日券は、大人の通常1日券(窓口価格)の期間・曜日による最安〜最高です。Web割引・早割・会員価格・オープン記念などの特別料金は含めていません。',
     footerMissing: '「平均オープンコース数」は公開データが見つからないため表示していません。「スキーヤーとスノーボーダーの割合」は、公式サイトで公表しているスキー場だけ表示しています。',
     footerMap: '地図: 地理院タイル(国土地理院)。地点の英語名: 気象庁 アメダス地点情報。スキー場の位置: 公式サイトの住所を国土地理院の住所検索で変換(住所では市町村までしか分からない場合は OpenStreetMap の検索結果を使用、© OpenStreetMap contributors)。',
-    footerTools: '作成: Leaflet・Chart.js を使用。'
+    footerTools: '作成: Leaflet・Chart.js を使用。',
+    footerHow: 'How Claude built this(AI statement・英語)'
   },
   en: {
     htmlTitle: 'Japan Ski Snow Map',
@@ -244,6 +245,7 @@ window.I18N = {
     footerTicket: 'Lift tickets show the lowest–highest regular adult 1-day price at the ticket window, by period or day of the week. Web discounts, early-bird, member and opening-event prices are not included.',
     footerMissing: 'The average number of open courses is not shown because no published data could be found. The skier/snowboarder ratio is shown only where the resort publishes it.',
     footerMap: 'Map: GSI tiles (Geospatial Information Authority of Japan). English station names: JMA AMeDAS station table. Resort locations: official addresses converted with the GSI address search (where an address only resolves to the town, the OpenStreetMap search result is used, © OpenStreetMap contributors).',
-    footerTools: 'Built with Leaflet and Chart.js.'
+    footerTools: 'Built with Leaflet and Chart.js.',
+    footerHow: 'How Claude built this (AI statement)'
   }
 };
