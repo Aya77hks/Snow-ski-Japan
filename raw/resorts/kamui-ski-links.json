@@ -1,0 +1,92 @@
+{
+  "id": "kamui-ski-links",
+  "name_ja": "カムイスキーリンクス",
+  "name_en": "Kamui Ski Links",
+  "prefecture_ja": "北海道",
+  "area_ja": "旭川市",
+  "area_en": "Asahikawa",
+  "official_url": "https://www.kamui-skilinks.com/",
+  "address_ja": "〒074-1181 北海道旭川市神居町西丘112",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式サイトで2026-27シーズンのリフト券料金表・前売シーズン券（2026年9月29日掲載）を案内しており、旭川駅からの路線バス（快速サンタ・リンクス線）も2026年12月19日～2027年3月31日の「スキー場営業日のみ」運行と記載。休業の告知はなし。",
+  "season": {
+    "season": "2026/27",
+    "open": null,
+    "close": null,
+    "note_ja": "2026/27の営業期間は公式サイトに未掲載（トップ・ガイドページの「営業予定期間」は前季の2025/12/13〜2026/3/31のまま）。参考：アクセスページの路線バスは2026年12月19日(土)～2027年3月31日(水)運行予定で「スキー場営業日のみ」運行とあるが、スキー場の営業日として明示されていないため日付は記録しない。",
+    "source": "https://www.kamui-skilinks.com/accsess/"
+  },
+  "hours": {
+    "season": "2025/26",
+    "day": "9:00-17:00",
+    "note_ja": "日本語ページの「営業時間 全日：9:00～17:00」は2025/26の営業予定期間と並記されたもの（2026/27の営業時間は未掲載）。英語ページは「9am-4:00pm daily」と記載しており食い違いあり。第5リフトは15:00終了。",
+    "source": "https://www.kamui-skilinks.com/today/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": null,
+    "hours": null,
+    "note_ja": "公式サイト（トップ・本日の営業・リフト券・英語ページ）にナイター営業の記載が一切ない。「なし」とも明記されていないためnull。営業時間は全日9:00～17:00の表記。",
+    "source": "https://www.kamui-skilinks.com/guide/"
+  },
+  "courses": {
+    "count": 26,
+    "note_ja": "本日の営業ページのコース一覧で26本（初級9・中級8・上級9）。英語版コースガイドPDFも「Courses 26」。",
+    "source": "https://www.kamui-skilinks.com/pdf_data/courseguide_en.pdf"
+  },
+  "difficulty": {
+    "beginner_pct": 35,
+    "intermediate_pct": 30,
+    "advanced_pct": 35,
+    "original_ja": "Terrain: Beginner 35% / Intermediate 30% / Advanced 35%（英語版コースガイドPDF）",
+    "note_ja": "公式コースガイドPDF（英語）に掲載の割合をそのまま採用。日本語の本日の営業ページのコース数（初級9・中級8・上級9）から計算すると35/31/35となり若干異なる。",
+    "source": "https://www.kamui-skilinks.com/pdf_data/courseguide_en.pdf"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "リフト券/レンタルページでスノーボードセット等のレンタルを案内、FAQでスノーボードスクールが多数所属と記載。コースガイドPDFにもSki/snowboard schoolの表記。",
+    "source": "https://www.kamui-skilinks.com/guide/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 5300,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "「2026-27シーズン リフト券 料金」表の大人1日券（税込）。表には「2024年9月24日より適用」の注記もある。ウェブ・窓口の価格区別の記載なし（ウェブストアでは1日券・4時間券のみ購入可）。ICカード保証料500円は別途（返却時返金）。変動価格の記載なし。",
+    "source": "https://www.kamui-skilinks.com/guide/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "公式サイトに東京からの鉄道ルートの記載なし。羽田空港から空路で旭川空港（約100分）、バスでJR旭川駅（約35分）、旭川駅前22番乗り場から道北バス455番「快速サンタ・リンクス線」で約40分。旭川空港からの予約制シャトル（前日17時までに要予約）もあり。",
+    "train_en": "No rail-only route from Tokyo is given on the official site. Fly Haneda to Asahikawa Airport (about 100 min), bus to JR Asahikawa Station (about 35 min), then Dohoku Bus No. 455 \"Rapid Santa Links Line\" from stop 22 in front of the station (about 40 min). A shuttle from Asahikawa Airport is also offered (reservation required by 17:00 the day before).",
+    "car_ja": "東京からの車ルートの記載なし。札幌から道央自動車道を深川ICで降り、国道12号経由で約90分。旭川市内からは国道12号で約30分。",
+    "car_en": "No driving route from Tokyo is given. From Sapporo take the Do-o Expressway to Fukagawa IC, then National Route 12 (about 90 min). From central Asahikawa about 30 min via Route 12.",
+    "source": "https://www.kamui-skilinks.com/accsess/"
+  },
+  "elevation": {
+    "base_m": 150,
+    "top_m": 751,
+    "source": "https://www.kamui-skilinks.com/pdf_data/courseguide_en.pdf"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（トップ・本日の営業・コースガイドPDF）にスキーヤー/スノーボーダー比率の記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし（本日の営業ページはその日の開閉状況のみ）。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.kamui-skilinks.com/",
+    "https://www.kamui-skilinks.com/guide/",
+    "https://www.kamui-skilinks.com/today/",
+    "https://www.kamui-skilinks.com/accsess/",
+    "https://www.kamui-skilinks.com/fb_news/",
+    "https://www.kamui-skilinks.com/2026-27seasonpass/",
+    "https://www.kamui-skilinks.com/contact/",
+    "https://www.kamui-skilinks.com/en/",
+    "https://www.kamui-skilinks.com/pdf_data/courseguide_en.pdf"
+  ]
+}

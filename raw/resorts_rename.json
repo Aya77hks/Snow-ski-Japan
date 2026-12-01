@@ -1,0 +1,7 @@
+{
+  "_about": "公式サイトで名称が変わっていることを確認したスキー場。build_resorts.ps1 が name_ja を現在の名称にし、元の名称を former_name_ja に残す。根拠は各スキー場 JSON の operating_note_ja。",
+  "daisen-white-resort": "大山マウンテンリゾート",
+  "ski-jam-katsuyama": "JAM福井勝山マウンテンリゾート",
+  "hakuba-goryu": "エイブル白馬五竜",
+  "lotte-arai": "アライマウンテンリゾート"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "sugadaira-kogen",
+  "name_ja": "菅平高原スノーリゾート",
+  "name_en": "Sugadaira Kogen Snow Resort",
+  "prefecture_ja": "長野県",
+  "area_ja": "菅平高原",
+  "area_en": "Sugadaira Kogen",
+  "official_url": "https://sugadaira-snowresort.com/",
+  "address_ja": "長野県上田市菅平高原1223-146",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式ニュース「【OPEN情報】11月28日（土）2026-27シーズン スタート！！」で営業開始を告知（当面は裏太郎ファミリーイーストのみ滑走可）。所在地表記は株式会社ハーレスキーリゾート内。パインビーク・太郎・ダボスの3エリア構成で、パインビークエリアとダボス・太郎エリアはリフト券が別（乗り換え不可）。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-11-28",
+    "close": null,
+    "note_ja": "2026年11月28日（土）にシーズン開始。終了日は未発表。FAQでは例年11月下旬～4月中旬（積雪により変更あり）、料金ページでは春料金が「2027/4/1～営業終了日」とされている。",
+    "source": "https://sugadaira-snowresort.com/1563/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-16:30",
+    "note_ja": "ハイシーズン・春滑りのリフト運行は8:30～16:30（チケット売場8:15～16:30、土日祝は16:45まで）。初滑り期間（11月下旬～12月上旬）はリフト8:30～15:30。積雪・天候により変更あり。",
+    "source": "https://sugadaira-snowresort.com/faq/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "18:00-21:00",
+    "note_ja": "公式FAQでナイターは「日の出ゲレンデにて営業」と案内し、詳細は菅平スキーハウス（株式会社菅平スキーハウス）のサイトを参照するよう案内。同サイトで2026-2027シーズンのナイター営業時間はPM6:00～PM9:00、営業日はカレンダー画像で掲載（特定日のみ）。菅平高原スノーリゾートのメインエリアのリフト券とは別料金（ナイター券 一般2,500円等）。",
+    "source": "https://ski-house.jp/skislope2/"
+  },
+  "courses": {
+    "count": 60,
+    "note_ja": "公式サイトの記載「60コース」（3エリアにまたがる175ヘクタール）。",
+    "source": "https://sugadaira-snowresort.com/attraction/"
+  },
+  "difficulty": {
+    "beginner_pct": null,
+    "intermediate_pct": null,
+    "advanced_pct": null,
+    "original_ja": "初心者／中級者／上級者（星による難易度表示のみ）",
+    "note_ja": "公式サイトに難易度別の割合・コース数の掲載なし。",
+    "source": "https://sugadaira-snowresort.com/attraction/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "公式FAQで「スキー、スノーボードを抱えてリフトに乗れますか」等スノーボード利用を前提とした案内あり。スノーボード滑走禁止の記載は見当たらない。",
+    "source": "https://sugadaira-snowresort.com/faq/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 6200,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "現地窓口のダボス・太郎エリア大人（中学生以上）1日券、2026/12/12～2027/3/31の料金。初滑り期間（～12/11）は4,200円、春（2027/4/1～）は5,200円。WEB前売り（ダボス・太郎エリア限定）は5,800円。パインビークエリアは別券で大人1日券6,000円（2026/12/5～2027/3/28、エリア間乗り換え不可）。初回のICカード購入時に保証金500円を別途預かり。変動価格の記載はなし。",
+    "source": "https://sugadaira-snowresort.com/ticket/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "東京駅から北陸新幹線で上田駅へ、上田駅から路線バス「菅平高原線」で約50分。2027年1月9日～3月28日の土日祝は上田駅温泉口から裏太郎・アンダーアーマー菅平アリーナへの直行バス（1,000円）あり。",
+    "train_en": "Hokuriku Shinkansen from Tokyo Station to Ueda Station, then the Sugadaira Kogen route bus (about 50 minutes). On weekends and holidays from Jan 9 to Mar 28, 2027, a direct bus (1,000 yen) runs from Ueda Station Onsen-guchi to Ura-Taro / Under Armour Sugadaira Arena.",
+    "car_ja": "東京から車で約2時間30分。公式ページに利用する高速道路・出口ICの記載なし。冬用タイヤ必須、須坂側の道路は急坂あり。",
+    "car_en": "About 2 hours 30 minutes by car from Tokyo. The official page does not name the expressway or exit interchange. Winter tires are required; the road from the Suzaka side has steep sections.",
+    "source": "https://sugadaira-snowresort.com/access/"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": null,
+    "source": ""
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（FAQ・コース紹介）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://sugadaira-snowresort.com/",
+    "https://sugadaira-snowresort.com/1563/",
+    "https://sugadaira-snowresort.com/news/",
+    "https://sugadaira-snowresort.com/faq/",
+    "https://sugadaira-snowresort.com/ticket/",
+    "https://sugadaira-snowresort.com/attraction/",
+    "https://sugadaira-snowresort.com/condition/",
+    "https://sugadaira-snowresort.com/access/",
+    "https://ski-house.jp/",
+    "https://ski-house.jp/skislope2/"
+  ]
+}

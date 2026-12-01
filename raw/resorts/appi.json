@@ -1,0 +1,94 @@
+{
+  "id": "appi",
+  "name_ja": "安比高原スキー場",
+  "name_en": "APPI Snow Mountain Resort (Appi Kogen Ski Resort)",
+  "prefecture_ja": "岩手県",
+  "area_ja": "八幡平市",
+  "area_en": "Hachimantai City",
+  "official_url": "https://www.appi.co.jp/snow-mountain-resort/",
+  "address_ja": "〒028-7306 岩手県八幡平市安比高原117",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式サイトで2026-27シーズンのチケット料金・リフト運行時間を掲載し、ゲレンデ状況ページに「12/5開幕！（予定）」と記載。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-05",
+    "close": "2027-05-05",
+    "note_ja": "予定。ゲレンデ状況ページ：「12/5開幕！（予定）」、アーリー12/5～18、レギュラー12/19～3/28、スプリング3/29～5/5。終了日はチケットページで「最長2027年5月5日（水・祝）」（積雪により早まる可能性）。",
+    "source": "https://www.appi.co.jp/snow-mountain-resort/ticket/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-17:00",
+    "note_ja": "リフト・ゴンドラは8:30～（一部リフト8:50～）。最終はレギュラーシーズン（12/19～3/28）のセントラルクワッド17:00で、他のリフトは15:00～15:30終了（安比ゴンドラは～1/31は15:00、2/1～15:30）。アーリーシーズン（12/5～18）はセントラルクワッド16:00、スプリングシーズン（3/29～）は全リフト15:30まで。",
+    "source": "https://www.appi.co.jp/snow-mountain-resort/course/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "-19:30 (一部日 -22:30) 最終乗車",
+    "note_ja": "ナイター営業期間2026年12月19日～2027年3月28日の土・日・祝日および特日（12/24～30、2/5、2/12、2/22）。コースガイドのカレンダー凡例に「～19:30 最終乗車」「～22:30 最終乗車」があるが、開始時刻と各日の区分は文字情報では確認できず。ナイター券（大人4,000円）は16:00から窓口販売。12/31は延長運行。参考：2025/26は16:00～20:00最終乗車（セントラルクワッド）。",
+    "source": "https://www.appi.co.jp/snow-mountain-resort/course/"
+  },
+  "courses": {
+    "count": 21,
+    "note_ja": "コースガイドに「コース数 21コース」、総滑走距離43,100m、最長滑走距離5,500m。",
+    "source": "https://www.appi.co.jp/snow-mountain-resort/course/"
+  },
+  "difficulty": {
+    "beginner_pct": 30,
+    "intermediate_pct": 40,
+    "advanced_pct": 30,
+    "original_ja": "初級30％　中級40％　上級30％",
+    "note_ja": "コースガイド掲載の割合をそのまま採用。",
+    "source": "https://www.appi.co.jp/snow-mountain-resort/course/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "「アイテム別滑走エリア」でスノーボードの類は「全ゲレンデ可」「全リフト乗車可」（流れ止め／リーシュコード装着が条件）。",
+    "source": "https://www.appi.co.jp/snow-mountain-resort/course/item.php"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 4900,
+    "price_max_jpy": 9500,
+    "variable": true,
+    "note_ja": "大人1日券（BLUE PASS）は期間別料金：アーリー（2026/12/5～12/18）・スプリング（2027/3/29～最長5/5）4,900円、レギュラー（2026/12/19～2027/3/28）9,500円。窓口・Web（アソビュー）同額。ICカード保証金500円込み（返却時返金）。上位券種のGOLD PASS 14,500円、BLACK PASS 33,500円は別。",
+    "source": "https://www.appi.co.jp/snow-mountain-resort/ticket/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "公式サイトに東京～盛岡間の記載なし。乗換は盛岡駅：JR花輪線で安比高原駅まで約1時間、または盛岡駅西口26番のりばから路線バスで約1時間～1時間15分（片道1,650円予定）。安比高原駅からはエリアシャトル（時刻表準備中）。",
+    "train_en": "The official site gives no Tokyo–Morioka leg. Transfer at Morioka Station: JR Hanawa Line to Appi-Kogen Station (about 1 hr), or route bus from Morioka Station west exit stop 26 (about 1 hr to 1 hr 15 min, 1,650 yen planned). Area shuttle from Appi-Kogen Station (timetable in preparation).",
+    "car_ja": "東京からの車ルート・降車ICの文字記載なし（IC別ルート図は画像のみ）。盛岡駅から東北自動車道経由で約1時間。冬季はスタッドレスタイヤ・チェーン必須。",
+    "car_en": "No driving route from Tokyo or exit IC is given in text (the IC route map is an image only). From Morioka Station about 1 hr via the Tohoku Expressway. Winter tires or chains required in winter.",
+    "source": "https://www.appi.co.jp/snow-mountain-resort/access/"
+  },
+  "elevation": {
+    "base_m": 620,
+    "top_m": 1328,
+    "source": "https://www.appi.co.jp/snow-mountain-resort/course/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（コースガイド・ゲレンデ状況）にスキーヤー/スノーボーダー比率の記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし（ゲレンデ状況ページは当日の状況のみ）。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.appi.co.jp/ski/",
+    "https://www.appi.co.jp/snow-mountain-resort/",
+    "https://www.appi.co.jp/snow-mountain-resort/ticket/",
+    "https://www.appi.co.jp/snow-mountain-resort/info/",
+    "https://www.appi.co.jp/snow-mountain-resort/course/",
+    "https://www.appi.co.jp/snow-mountain-resort/course/item.php",
+    "https://www.appi.co.jp/snow-mountain-resort/course/illumination-night-skiing.php",
+    "https://www.appi.co.jp/snow-mountain-resort/access/",
+    "https://www.appi.co.jp/snow-mountain-resort/offseason/access/",
+    "https://www.appi.co.jp/access-winter/",
+    "https://www.appi.co.jp/faq/"
+  ]
+}

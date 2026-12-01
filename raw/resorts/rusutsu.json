@@ -1,0 +1,93 @@
+{
+  "id": "rusutsu",
+  "name_ja": "ルスツリゾート",
+  "name_en": "Rusutsu Resort",
+  "prefecture_ja": "北海道",
+  "area_ja": "留寿都村",
+  "area_en": "Rusutsu",
+  "official_url": "https://rusutsu.com/",
+  "address_ja": "〒048-1711 北海道虻田郡留寿都村字泉川13番地",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式お知らせで2026/12/1(火)より一部のコースでスキー場営業を開始すると発表。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-01",
+    "close": "2027-03-31",
+    "note_ja": "リフト券ページでは初滑りシーズン①を「2026/11/28(土)予定」としていたが、公式お知らせで12/1(火)より一部コース（イゾラ第5ペアリフト・イゾラゴンドラ、スティームボートBコース上部）で営業開始。終了日はリフト券ページの期間区分（春スキーシーズン：2027/3/15～3/31）の最終日による（https://rusutsu.com/winter-lift-tickets/）。",
+    "source": "https://rusutsu.com/information/winter-open/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": null,
+    "note_ja": "公式サイトで日中のリフト営業時間の記載を確認できず（リフト運行状況ページの「運行予定時間」欄は取得時に空欄）。リフト券ページには「リフト終了時間は期間や状況により変更」とあり、センターチケット売場は8:15～16:45。",
+    "source": "https://rusutsu.com/winter-lift-tickets/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "16:00-20:00",
+    "note_ja": "ナイター営業期間は2026/12月中旬頃～2027/3/30(火)、リフト最終乗車19:45。コースの積雪量や状況により変動する場合あり。ナイターコースはウエストMt.の5コース（ゲレンデマップ表示）。ナイター券 大人4,000円。",
+    "source": "https://rusutsu.com/winter-lift-tickets/"
+  },
+  "courses": {
+    "count": 37,
+    "note_ja": "ゲレンデマップ掲載の37コース（ウエストMt.11・イーストMt.8・Mt.イゾラ18）。別途スノーパーク・キッズパークあり。",
+    "source": "https://rusutsu.com/trail-map/"
+  },
+  "difficulty": {
+    "beginner_pct": 27,
+    "intermediate_pct": 32,
+    "advanced_pct": 41,
+    "original_ja": "初級10・中級12・上級11・最上級4（コース数）",
+    "note_ja": "公式はコース数のみ掲載。最上級4コースを上級に合算（15コース）し、全37コースに対する割合を整数に四捨五入。",
+    "source": "https://rusutsu.com/trail-map/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "ゲレンデマップでゴンドラ・リフト乗車可能な滑走用具にスノーボードを掲載（リーシュコード必須）。",
+    "source": "https://rusutsu.com/trail-map/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 7900,
+    "price_max_jpy": 16700,
+    "variable": true,
+    "note_ja": "大人(19～64歳)1日券の窓口価格。期間別固定料金（初滑り①7,900円・初滑り②10,500円・レギュラー16,700円・春スキー10,500円）で変動価格制の記載はなし。オンライン（ルスツアプリ）価格はレギュラー13,200円・春10,500円、初滑り期間は窓口販売のみ。ICカード保証金は不要。",
+    "source": "https://rusutsu.com/winter-lift-tickets/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "羽田空港から新千歳空港へ空路（所要時間は公式ページに記載なし）。新千歳空港から事前予約制シャトルバス「ビッグランズ号」でルスツリゾートへ約120分（片道オンライン予約5,000円、冬季は2026/11/28～2027/3/30運行）。",
+    "train_en": "Fly from Haneda to New Chitose Airport (flight time not stated on the official site). From New Chitose take the reservation-only Big Runs shuttle bus to the resort, about 120 min (5,000 yen one way when booked online; winter service 2026/11/28-2027/3/30).",
+    "car_ja": "新千歳空港から国道36号・道道16号・国道276号・国道230号経由で約90分。札幌市内からは国道230号（石山通）経由で約90分。公式の案内は一般道ルートのみで、高速道路・出口ICの記載なし（https://rusutsu.com/by-car/）。",
+    "car_en": "From New Chitose Airport via Routes 36, 16, 276 and 230, about 90 min; from central Sapporo via Route 230 (Ishiyama-dori), about 90 min. The official site gives only ordinary-road routes, with no expressway or exit IC.",
+    "source": "https://rusutsu.com/access-shuttle-bus-new-chitose-airport/"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": 994,
+    "source": "https://rusutsu.com/blog/032/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（ゲレンデマップ・冬のルスツ・公式ブログ）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://rusutsu.com/",
+    "https://rusutsu.com/information/winter-open/",
+    "https://rusutsu.com/winter-lift-tickets/",
+    "https://rusutsu.com/rusutsu-in-winter/",
+    "https://rusutsu.com/trail-map/",
+    "https://rusutsu.com/lift-and-trail-status/",
+    "https://rusutsu.com/snow-and-weather-report/",
+    "https://rusutsu.com/by-car/",
+    "https://rusutsu.com/access-shuttle-bus-new-chitose-airport/",
+    "https://rusutsu.com/blog/032/"
+  ]
+}

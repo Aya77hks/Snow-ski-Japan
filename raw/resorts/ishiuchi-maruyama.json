@@ -1,0 +1,93 @@
+{
+  "id": "ishiuchi-maruyama",
+  "name_ja": "石打丸山スキー場",
+  "name_en": "Ishiuchi Maruyama Ski Resort",
+  "prefecture_ja": "新潟県",
+  "area_ja": "南魚沼（石打）",
+  "area_en": "Minamiuonuma (Ishiuchi)",
+  "official_url": "https://ishiuchi.or.jp/winter",
+  "address_ja": "〒949-6372 新潟県南魚沼市石打1699",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式トップに「冬季営業は12月18日(金)OPENを予定」と掲載（11/30 08:00更新）。運営はアルピナBI株式会社（石打事業所）。入口は中央口・北口・ハツカ石口。GALA湯沢と連絡リフトで接続（YUZAWA SNOW LINK接続期間中）。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-18",
+    "close": "2027-04-04",
+    "note_ja": "通常営業2026/12/18(金)〜2027/4/4(日)（オープンは予定）。北口は2027/3/28(日)までの予定。",
+    "source": "https://ishiuchi.or.jp/winter/ski/lift-course"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-17:00",
+    "note_ja": "通常営業8:30〜17:00（ナイター非開催日は17:00まで）。各リフトの運行予定時間は現時点で未掲載。",
+    "source": "https://ishiuchi.or.jp/winter/ski/lift-course"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "16:00-20:00",
+    "note_ja": "2026/12/26(土)〜2027/2/27(土)は毎日、3月は金・土・祝日に開催予定。ハツカ石口のナイターは2/27までの毎土曜日。最大9コース、一部リフト・コースは19:50まで。営業エリアはコンディションで変動。",
+    "source": "https://ishiuchi.or.jp/winter/ski/night-ski"
+  },
+  "courses": {
+    "count": 27,
+    "note_ja": "公式のコース一覧（番号1〜27、サンライズラインは上部・下部に分けて表示）を数えた値で、総数の明記はない。別途ツリーランエリア2か所、スノーパーク等あり。スキー場総面積236ha、最長滑走距離4,000m（石打丸山とは）。",
+    "source": "https://ishiuchi.or.jp/winter/ski/lift-course"
+  },
+  "difficulty": {
+    "beginner_pct": 39,
+    "intermediate_pct": 39,
+    "advanced_pct": 22,
+    "original_ja": "初級コース9、中級コース9、上級コース5、連絡コース4",
+    "note_ja": "公式に割合の掲載はなく、コース一覧のレベル別コース数から算出。連絡コース4本は難易度区分ではないため除外し、23コースを基準に計算（最大剰余法で整数化）。",
+    "source": "https://ishiuchi.or.jp/winter/ski/lift-course"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "公式の施設利用約款ページでリフト乗車時のボーダーへの注意事項が示され、FAQではスノーボードのレンタル（子供用サイズ含む）を案内している。滑走可能用具一覧そのものは画像で、本文に「スノーボード可」の文言はない。",
+    "source": "https://ishiuchi.or.jp/winter/rule/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 5200,
+    "price_max_jpy": 8500,
+    "variable": true,
+    "note_ja": "「フレックスタイム1日券（8.5時間有効）変動価格制」大人：事前WEB（国内居住者）5,200〜6,800円（日毎に変動）、事前WEB（一般）7,900円、窓口8,500円（固定）。最安値＝事前WEB（国内）の下限、最高値＝窓口価格。8:30〜20:00有効の「オールデイ1日券」は窓口9,400円（事前WEB国内5,700〜7,500円）。湯沢高原・GALA湯沢との共通券「YUZAWA SNOW LINK（三山共通券）」あり。障がい者割引は「26-27シーズン価格調整中」と表示。",
+    "source": "https://ishiuchi.or.jp/winter/price"
+  },
+  "access_from_tokyo": {
+    "train_ja": "東京駅から上越新幹線で越後湯沢駅（最短約80分）。越後湯沢駅東口バスロータリーから無料シャトルバス（直行便）またはタクシーで約10分。2026-27シーズンの時刻表は準備中。",
+    "train_en": "Joetsu Shinkansen from Tokyo Station to Echigo-Yuzawa (about 80 min at fastest), then the free shuttle bus from the east-exit bus rotary or a taxi, about 10 min. The 2026-27 bus timetable is still being prepared.",
+    "car_ja": "関越自動車道 塩沢石打ICから国道17号を越後湯沢方面へ約5分（練馬ICから塩沢石打ICまで約120分）。",
+    "car_en": "Kan-etsu Expressway to Shiozawa-Ishiuchi IC, then about 5 min on Route 17 toward Echigo-Yuzawa (about 120 min from Nerima IC to Shiozawa-Ishiuchi IC).",
+    "source": "https://ishiuchi.or.jp/winter/access"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": null,
+    "source": null
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（リフト・コース、よくある質問、石打丸山とは）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイト（リフト・コース、よくある質問、石打丸山とは）に記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://ishiuchi.or.jp/winter",
+    "https://ishiuchi.or.jp/winter/ski/lift-course",
+    "https://ishiuchi.or.jp/winter/ski/night-ski",
+    "https://ishiuchi.or.jp/winter/price",
+    "https://ishiuchi.or.jp/winter/access",
+    "https://ishiuchi.or.jp/winter/about",
+    "https://ishiuchi.or.jp/winter/faq",
+    "https://ishiuchi.or.jp/winter/rule/",
+    "https://ishiuchi.or.jp/winter/company/",
+    "https://ishiuchi.or.jp/winter/wp/wp-content/uploads/2025/12/25-26_ysl%EF%BC%86ishiuchi_%E3%83%9E%E3%83%83%E3%83%97.pdf"
+  ]
+}

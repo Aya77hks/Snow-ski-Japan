@@ -1,0 +1,90 @@
+{
+  "id": "furano",
+  "name_ja": "富良野スキー場",
+  "name_en": "Furano Ski Resort",
+  "prefecture_ja": "北海道",
+  "area_ja": "富良野市",
+  "area_en": "Furano",
+  "official_url": "https://www.princehotels.co.jp/ski/furano/winter/",
+  "address_ja": "〒076-8511 北海道富良野市中御料",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式コースマップページで「2026-2027シーズン 11月28日(土)より営業中！」と案内。運営はプリンスホテル。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-11-28",
+    "close": "2027-05-05",
+    "note_ja": "営業期間2026年11月28日(土)～2027年5月5日(水・祝)（オープン日は＜予定＞表記、11/28より営業中）。北の峰ゾーンは12月下旬オープンで春スキー期間（3/23～）は営業なし。",
+    "source": "https://www.princehotels.co.jp/ski/furano/2026.2027_sk_iresorts_infor"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-16:00",
+    "note_ja": "富良野ゾーンは3月22日まで8:30～16:00または日没まで、春スキー期間（3/23～5/5）は9:00～16:00。北の峰ゾーンは12月下旬～3月22日、富良野ゾーンと同時間。",
+    "source": "https://www.princehotels.co.jp/ski/furano/2026.2027_sk_iresorts_infor"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "16:00-18:00",
+    "note_ja": "富良野ゾーン12月中旬～3月21日、北の峰ゾーン12月下旬～3月21日。12/26～1/3および土日祝は19:30まで延長。ナイター券 大人：平日3,100円、特定日3,900円。",
+    "source": "https://www.princehotels.co.jp/ski/furano/2026.2027_sk_iresorts_infor"
+  },
+  "courses": {
+    "count": 28,
+    "note_ja": "公式「全28コース」（富良野ゾーン・北の峰ゾーン合計）。最長滑走距離約4,000m、最大斜度34°。",
+    "source": "https://www.princehotels.co.jp/ski/furano/2026.2027_sk_iresorts_infor"
+  },
+  "difficulty": {
+    "beginner_pct": 40,
+    "intermediate_pct": 40,
+    "advanced_pct": 20,
+    "original_ja": "初級40%・中級40%・上級20%",
+    "note_ja": "公式掲載の比率をそのまま採用。",
+    "source": "https://www.princehotels.co.jp/ski/furano/2026.2027_sk_iresorts_infor"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "公式「2026-2027 滑走可能用具一覧」（富良野スキー場 雪上用具一覧PDF）でスノーボードを「全面滑走可能」に掲載。リーシュコード必須。",
+    "source": "https://www.princehotels.co.jp/file.jsp?id=463112"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 7500,
+    "price_max_jpy": 9000,
+    "variable": true,
+    "note_ja": "大人1日券の通常料金（当日リフト券売り場とWEBの価格差の記載なし）。アーリー（11/28～12/4）・スプリング（3/23～5/5）7,500円、シーズン（12/5～3/22）9,000円の期間別固定料金で、変動価格制の記載はなし。SEIBU PRINCE GLOBAL REWARDS会員価格は6,000円／7,500円。ICカード保証金の記載なし。",
+    "source": "https://www.princehotels.co.jp/ski/furano/winter/lift/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "羽田空港から旭川空港へ空路（所要時間は公式ページに記載なし）。旭川空港から新富良野プリンスホテル行きバス「ラベンダー号」（1日7便、所要時間の記載なし）。またはJR旭川駅からJRで富良野駅へ約70分、タクシーでスキー場まで約12分。",
+    "train_en": "Fly from Haneda to Asahikawa Airport (flight time not stated on the official site). Take the Lavender-go bus from Asahikawa Airport to the New Furano Prince Hotel (7 runs a day; travel time not stated). Alternatively, JR from Asahikawa Station to Furano Station (about 70 min), then a taxi (about 12 min).",
+    "car_ja": "道央自動車道を札幌ICから三笠ICへ、道道美唄富良野線（桂沢経由）で富良野へ。札幌から114km、約2時間。旭川からは国道237号線経由60km、約1時間25分。",
+    "car_en": "Take the Do-o Expressway from Sapporo IC to Mikasa IC, then the Bibai-Furano road via Katsurazawa; 114 km, about 2 h from Sapporo. From Asahikawa, 60 km via Route 237, about 1 h 25 min.",
+    "source": "https://www.princehotels.co.jp/ski/furano/winter/access/"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": null,
+    "source": null
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（ゲレンデ情報・コースマップ）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.princehotels.co.jp/ski/furano/winter/",
+    "https://www.princehotels.co.jp/ski/furano/2026.2027_sk_iresorts_infor",
+    "https://www.princehotels.co.jp/ski/furano/winter/lift/",
+    "https://www.princehotels.co.jp/ski/furano/winter/coursemap/",
+    "https://www.princehotels.co.jp/ski/furano/winter/access/",
+    "https://www.princehotels.co.jp/ski/furano/informations?tab=businesshours",
+    "https://www.princehotels.co.jp/file.jsp?id=463112"
+  ]
+}

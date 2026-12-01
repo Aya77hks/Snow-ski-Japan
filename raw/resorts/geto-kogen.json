@@ -1,0 +1,89 @@
+{
+  "id": "geto-kogen",
+  "name_ja": "夏油高原スキー場",
+  "name_en": "Geto Kogen Resort",
+  "prefecture_ja": "岩手県",
+  "area_ja": "北上市",
+  "area_en": "Kitakami City",
+  "official_url": "https://www.getokogen.com/",
+  "address_ja": "〒024-0322 岩手県北上市和賀町岩崎新田国有林内",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式サイトの名称は「夏油高原リゾート（GETO KOGEN）」、運営は株式会社北日本リゾート。2026.11.25のお知らせで「11/28（土）にスキーシーズン開幕！」、11/29付で11/30以降も第1ゴンドラのみで営業と告知。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-11-28",
+    "close": "2027-05-05",
+    "note_ja": "開幕は11/28（土）（お知らせで確定）。12/4までは第1ゴンドラのみの初滑り期間、レギュラーシーズン12/5～3/28、スプリングシーズン3/29～5/5。終了日5/5は予定。",
+    "source": "https://www.getokogen.com/winter/02service/index.html"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-16:30",
+    "note_ja": "レギュラーシーズン（12/5～3/28）のリフト運行時間（終了は最終乗車）。第1ゴンドラは9:00～16:00（1/8までは15:45）、第2ゴンドラ9:15～15:15（土日祝等のみ）、クワッドリフト9:30～15:30、第2ペアリフトは1/8まで・4/6以降16:00終了。初滑り期間（～12/4）は第1ゴンドラのみ（11/30以降の告知では9:00～15:45）。天候により変更あり。",
+    "source": "https://www.getokogen.com/winter/02service/index.html"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "16:00-20:00",
+    "note_ja": "「2026-27シーズンのナイター営業内容は第1ペアリフトでの営業」。12/12～2/28の土日祝および12/26～1/3に営業、平日のナイター営業なし。ナイター対応コースはA1・A3・A4。ナイター券大人2,700円。",
+    "source": "https://www.getokogen.com/winter/02service/index.html"
+  },
+  "courses": {
+    "count": 14,
+    "note_ja": "コースガイドのA1～A6、B1～B3、C1～C5の14コース（ページ上の一覧から数えたもので、総数の明記はなし）。別にツリーランエリアあり（コース数に含めず）。最長はA1コース2,120m。",
+    "source": "https://www.getokogen.com/winter/01trail/index.html"
+  },
+  "difficulty": {
+    "beginner_pct": null,
+    "intermediate_pct": null,
+    "advanced_pct": null,
+    "original_ja": "コース説明に「初心者デビューの緩斜面」「初級者ゲレンデ」「中級者バーン」「上級非圧雪バーン」等の記述あり（初級的2・中級的3・上級的4、A1は「初心者から中級者」、A2・A6・C1・C2は記載なし）",
+    "note_ja": "レベル別の割合・本数の公式な内訳がなく、5コースはレベル不明のためnull。",
+    "source": "https://www.getokogen.com/winter/01trail/index.html"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "公式サイトにスノーボードスクール（JSBA公認）の案内・専用電話番号あり。コースごとのスノーボード制限の記載なし。",
+    "source": "https://www.getokogen.com/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 5300,
+    "price_max_jpy": 6900,
+    "variable": true,
+    "note_ja": "「冬季営業リフト料金」表（年度表記なし、同ページに2026-27ナイター案内あり）。大人1日券6,900円（ゲート通過から連続8時間、当日のみ）。開業～12/4と3/29～営業終了は早期・春季券5,300円の期間別料金で、日ごとの変動価格ではない。窓口購入（事前購入QRは引換機で交換）、Web価格の別記載なし。ICカード保証金500円別途（返却時返金）。12/4までの早割リフト券は金額掲載なし。",
+    "source": "https://www.getokogen.com/winter/02service/index.html"
+  },
+  "access_from_tokyo": {
+    "train_ja": "東京駅から東北新幹線で北上駅へ（ページに時刻表あり、所要時間の明記なし）。北上駅東口から夏油高原行きシャトルバス（2026-27シーズンから有料、北上駅東口乗車は1,000円・現金のみ、運行日カレンダーあり）。",
+    "train_en": "Tohoku Shinkansen from Tokyo Station to Kitakami Station (timetable on the page; travel time not stated). From Kitakami Station East Exit take the Geto Kogen shuttle bus (paid from 2026-27; 1,000 yen cash from Kitakami Station; runs on calendar days).",
+    "car_ja": "仙台方面からは北上金ヶ崎ICより約30分（盛岡方面は北上江釣子ICより約40分、秋田方面は北上西ICより約25分）。高速道路の路線名の記載なし。冬季は滑り止め必須、23:00～5:00は道路通行止め。",
+    "car_en": "From the Sendai direction exit at Kitakami-Kanegasaki IC, about 30 min (Kitakami-Esashi IC about 40 min from the Morioka side; Kitakami-Nishi IC about 25 min from the Akita side). Expressway name not stated. Winter tires required; access road closed 23:00-5:00.",
+    "source": "https://www.getokogen.com/winter/05access/index.html"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": null,
+    "source": null
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（コースガイド・マウンテン情報）にスキーヤー/スノーボーダー比率の記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし（コース開放状況ページは当日分のみ）。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.getokogen.com/",
+    "https://www.getokogen.com/winter/index.html",
+    "https://www.getokogen.com/winter/02service/index.html",
+    "https://www.getokogen.com/winter/01trail/index.html",
+    "https://www.getokogen.com/winter/05access/index.html",
+    "https://www.getokogen.com/winter/04activity/mountain.html"
+  ]
+}

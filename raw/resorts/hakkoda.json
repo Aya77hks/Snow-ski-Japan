@@ -1,0 +1,94 @@
+{
+  "id": "hakkoda",
+  "name_ja": "八甲田スキー場",
+  "name_en": "Hakkoda Ski Area",
+  "prefecture_ja": "青森県",
+  "area_ja": "青森市",
+  "area_en": "Aomori City",
+  "official_url": "https://hakkoda-ropeway.jp/ski/",
+  "address_ja": "〒030-0188 青森市大字荒川字寒水沢1番地12（運営会社 八甲田ロープウェー株式会社の所在地）",
+  "operating_2026_27": true,
+  "operating_note_ja": "運営は八甲田ロープウェー株式会社。2026年11月21日より「26-27スノーシーズン券」を販売開始とお知らせあり。2026年11月30日はロープウェーが山頂強風のため終日運休と表示（天候による日次運休）。令和9年5月25日～の機械点検運休の告知はあるが冬季シーズンへの影響の記載なし。",
+  "season": {
+    "season": "2026/27",
+    "open": null,
+    "close": null,
+    "note_ja": "2026/27の具体的な開始・終了日は未掲載。Q&Aでは「スキーコース開放期間は、例年12月上旬～5月中旬」（雪の状況により前後）、スキー情報ページは「例年12月上旬から5月上旬まで」と記載。",
+    "source": "https://hakkoda-ropeway.jp/qa/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "9:00-15:40",
+    "note_ja": "スキー場単独の営業時間はなく、ロープウェーの運行時間（始発～最終上り便）。冬季（11月中旬～2月）9:00～15:40、3月～11月上旬は9:00～16:20。15～20分間隔運行、風速25m/s以上・荒天時は運休。季節別の固定時刻表で年度表記はなし。",
+    "source": "https://hakkoda-ropeway.jp/fare_time/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": null,
+    "hours": null,
+    "note_ja": "公式サイトにナイター営業の記載なし（「なし」とも明記されていない）。ロープウェーの最終上り便は冬季15:40。",
+    "source": "https://hakkoda-ropeway.jp/ski/"
+  },
+  "courses": {
+    "count": 2,
+    "note_ja": "ダイレクトコース（3.5km）とフォレストコース（5.0km）の2本、いずれも非圧雪。別に管理区域外のツアールート6本あり（コース数に含めず）。標高はツアールート起点1,324m（箒場岱ルート1,450m）の記載のみで、2コースの山頂・山麓標高は記載なし。初心者は隣接の八甲田国際スキー場（別スキー場）を案内。",
+    "source": "https://hakkoda-ropeway.jp/ski/"
+  },
+  "difficulty": {
+    "beginner_pct": null,
+    "intermediate_pct": null,
+    "advanced_pct": null,
+    "original_ja": "ダイレクトコース：中級～上級者向け／フォレストコース：中級～上級者向け",
+    "note_ja": "割合・レベル別内訳の掲載なし。2本とも「中級～上級者向け」で中級と上級に分けられないためnull。初心者向けコースはなし。",
+    "source": "https://hakkoda-ropeway.jp/ski/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "スキー情報ページに「スキー＆スノーボードコース」と明記（英語版も SKI & SNOWBOARD COURSES）。Q&Aではスノースクート等の滑走も可能と記載。",
+    "source": "https://hakkoda-ropeway.jp/ski/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": null,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "リフトはなくロープウェー利用のため1日券の設定なし（運賃ページに1日券の記載なし）。参考（令和8年8月1日改定運賃、大人・中学生以上）：片道1,550円、往復2,500円、6回券7,050円、11回券12,000円、1か月券40,000円、スノーシーズン券72,500円。",
+    "source": "https://hakkoda-ropeway.jp/fare_time/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "公式サイトに東京からの経路の記載なし。乗換地点は青森駅：青森駅からJRバス（冬季は酸ヶ湯温泉方面のみ運行）でロープウェー最寄りのバス停まで冬季約80分（夏季約60分）、片道1,290円。",
+    "train_en": "The official site gives no route from Tokyo. Transfer point is Aomori Station: JR Bus (in winter runs only toward Sukayu Onsen) to the bus stop at the ropeway, about 80 min in winter (about 60 min in summer), 1,290 yen one way.",
+    "car_ja": "東北自動車道 青森中央ICから約19km（所要時間の記載なし）。八甲田・十和田ゴールドライン（国道103号）経由。",
+    "car_en": "Tohoku Expressway, Aomori-chuo IC, then about 19 km via the Hakkoda-Towada Gold Line (Route 103); no travel time stated.",
+    "source": "https://hakkoda-ropeway.jp/access/"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": null,
+    "source": null
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（スキー情報・Q&A）にスキーヤー/スノーボーダー比率の記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし（データページの過去オープン期間はグラフ画像のみ）。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.hakkoda-ropeway.jp/",
+    "https://hakkoda-ropeway.jp/ski/",
+    "https://hakkoda-ropeway.jp/en/ski/",
+    "https://hakkoda-ropeway.jp/fare_time/",
+    "https://hakkoda-ropeway.jp/access/",
+    "https://hakkoda-ropeway.jp/about/",
+    "https://hakkoda-ropeway.jp/qa/",
+    "https://hakkoda-ropeway.jp/guide/",
+    "https://hakkoda-ropeway.jp/guide/data/",
+    "https://hakkoda-ropeway.jp/2026/11/16/",
+    "https://hakkoda-ropeway.jp/2026/09/24/"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "tazawako",
+  "name_ja": "田沢湖スキー場",
+  "name_en": "Tazawako Skiing Area",
+  "prefecture_ja": "秋田県",
+  "area_ja": "仙北市",
+  "area_en": "Semboku City",
+  "official_url": "https://www.tazawako-ski.com/",
+  "address_ja": "〒014-1201 秋田県仙北市田沢湖水沢温泉郷",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式サイト上の表記は「たざわ湖スキー場」。トップページで「2026-2027シーズンへ向けて準備中」（2026/11/17時点で全リフト・コース準備中）、26-27シーズン券・1日券5枚セットの販売告知あり。休業の告知はなし。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-19",
+    "close": "2027-03-28",
+    "note_ja": "リフトページの営業時間欄に「2026年12月19日（土曜日）〜2027年3月28日（日曜日）予定」。",
+    "source": "https://www.tazawako-ski.com/lif/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "9:00-16:00",
+    "note_ja": "リフト運行時間（画像掲載、年度表記なし）。ぎんれい・かもしかクワッドは平日9:00～16:00、土休日・年末年始8:30～16:00。ぎんれい第3リフト9:30～15:50（土休日等9:00～）、黒森山リフトは土休日9:00～12:00、水沢リフトは2月18日（木）から平日運休。",
+    "source": "https://www.tazawako-ski.com/lif/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": null,
+    "hours": null,
+    "note_ja": "公式サイト（トップ・リフト・コース紹介）にナイター営業の記載なし（「なし」とも明記されていない）。リフトは最終16:00まで。",
+    "source": "https://www.tazawako-ski.com/lif/"
+  },
+  "courses": {
+    "count": 13,
+    "note_ja": "コース紹介ページに「初級から上級まで 楽しめる全13コース！」。",
+    "source": "https://www.tazawako-ski.com/cou/"
+  },
+  "difficulty": {
+    "beginner_pct": 31,
+    "intermediate_pct": 31,
+    "advanced_pct": 38,
+    "original_ja": "初級コース4本（かもしか・かもしかジュニア・水沢・白樺）、中級コース4本（かもしか林間・駒ケ岳第2・国体・ぎんれいユートピア）、上級コース5本（黒森山・駒ケ岳第3・ぎんれい第2・ぎんれいパラダイス・水沢チャンピオン）",
+    "note_ja": "公式の割合表記はなし。コース紹介ページのレベル別見出しに掲載のコース数（4/4/5、計13）から整数%を計算。なおコースマップ画像では国体コースが上級色で描かれており、ページの分類と異なる。",
+    "source": "https://www.tazawako-ski.com/cou/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "コースマップにスキー学校（スキー・スノーボード）の表示、コース紹介で水沢チャンピオンコースを「深雪のスキーやスノーボードを楽しみたい方」向けと紹介。滑走禁止の記載なし。",
+    "source": "https://www.tazawako-ski.com/cou/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 5800,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "リフトページの料金表画像の大人1日券（税込）。画像に年度表記はないが、同ページは2026-27の営業期間を掲載。窓口・Webの区別、ICカード保証金の記載なし。変動価格の記載なし。",
+    "source": "https://www.tazawako-ski.com/lif/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "秋田新幹線で田沢湖駅下車、駅前から羽後交通の定期バスで約30分（タクシーは約20分）。首都圏からは羽後交通の高速バス「レイク＆ポート号」（全席予約制）もあり。",
+    "train_en": "Akita Shinkansen to Tazawako Station, then Ugo Kotsu scheduled bus from the station (about 30 min; taxi about 20 min). The Ugo Kotsu \"Lake & Port\" highway bus from the Tokyo area (reservations required) is also listed.",
+    "car_ja": "東京・仙台・盛岡方面から東北自動車道 盛岡ICで降り、国道46号経由で約1時間。",
+    "car_en": "From Tokyo/Sendai/Morioka: Tohoku Expressway to Morioka IC, then Route 46, about 1 hr.",
+    "source": "https://www.tazawako-ski.com/acc/"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": 1186,
+    "source": "https://www.tazawako-ski.com/site/wp-content/themes/tazaski/img/lif/map.jpg"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（コース紹介・リフト）にスキーヤー/スノーボーダー比率の記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし（トップページは当日のコース状況のみ）。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.tazawako-ski.com/",
+    "https://www.tazawako-ski.com/lif/",
+    "https://www.tazawako-ski.com/site/wp-content/themes/tazaski/img/lif/img01.png",
+    "https://www.tazawako-ski.com/site/wp-content/themes/tazaski/img/lif/img02.png",
+    "https://www.tazawako-ski.com/site/wp-content/themes/tazaski/img/lif/map.jpg",
+    "https://www.tazawako-ski.com/cou/",
+    "https://www.tazawako-ski.com/acc/",
+    "https://www.tazawako-ski.com/eve/",
+    "https://www.tazawako-ski.com/post-5866/"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "gala-yuzawa",
+  "name_ja": "GALA湯沢スキー場",
+  "name_en": "GALA Yuzawa Ski Resort",
+  "prefecture_ja": "新潟県",
+  "area_ja": "湯沢（湯沢町）",
+  "area_en": "Yuzawa (Yuzawa Town)",
+  "official_url": "https://gala.co.jp/winter/",
+  "address_ja": "〒949-6101 新潟県南魚沼郡湯沢町大字湯沢字茅平1039-2",
+  "operating_2026_27": true,
+  "operating_note_ja": "2026-27シーズン営業予定（2026/11/19付の公式PDF）。ただし南エリアは2026-27シーズン営業休止（260万ダラー、ブロンコ、イライザ、バットマンの4コースとワゴネット、湯沢高原への連絡ロープウェイ「ランドー」）。中央・北の2エリアで営業し、湯沢高原への連絡はシャトルバス。2026/12/12〜12/18は観光営業のみで滑走不可。運営は(株)ガーラ湯沢（JR東日本グループ）。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-19",
+    "close": "2027-05-05",
+    "note_ja": "ゲレンデ営業（滑走可）：2026/12/19(土)〜2027/5/5(水・祝)。観光営業（ゴンドラ・観光リフトのみ、滑走不可）：2026/12/12(土)〜12/18(金)。積雪状況により変更の場合あり。",
+    "source": "https://gala.co.jp/winter/hours-pricing/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": null,
+    "note_ja": "「営業時間・リフト料金」ページに営業期間と料金は掲載されているが、2026/27のリフト営業時間は表示されていない。",
+    "source": "https://gala.co.jp/winter/hours-pricing/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": null,
+    "note_ja": "2026/11/19付の公式PDFに、2026/27シーズンはナイター営業を全8回、2027/1/15〜2/27の隔週金・土曜に開催予定と記載。時間帯の記載なし。ナイター営業の土曜にあわせてガーラ湯沢発東京行き上越新幹線の運転も予定。",
+    "source": "https://gala.co.jp/cmsw/wp-content/uploads/2026/11/2027ウィンターシーズンの営業について20261119-1.pdf"
+  },
+  "courses": {
+    "count": 16,
+    "note_ja": "公式記載：コース本数16本（北エリア6、中央エリア5、南エリア4、下山コース1）、ゲレンデ面積70ha、リフト11基、最長滑走距離2,500m、最大斜度33°。2026-27は南エリア4コースが休止のため、実際に営業予定なのは12コース。",
+    "source": "https://gala.co.jp/winter/gelande/"
+  },
+  "difficulty": {
+    "beginner_pct": 35,
+    "intermediate_pct": 45,
+    "advanced_pct": 20,
+    "original_ja": "初級者コース35%、中級者コース45%、上級者コース20%",
+    "note_ja": "公式掲載の割合（南エリアを含む16コースベース）。コース表では「初中級」（エンターテインメント、ファルコン）の区分もある。",
+    "source": "https://gala.co.jp/winter/gelande/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "公式の「当スキー場にて滑走ができる用具例」にスノーボードが記載。",
+    "source": "https://gala.co.jp/winter/gelande/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 8000,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "「ゴンドラ&リフト券 1日」大人8,000円（WEB券と別に掲載された通常価格。「窓口」との明記はなし）。WEB 1日券は7,000円。未就学児は大人1名につき2名まで無料。石打丸山・湯沢高原と共通の「YUZAWA SNOW LINK 三山共通券」があるが、料金はGALA公式ページに掲載なし（外部サイトで販売）。",
+    "source": "https://gala.co.jp/winter/hours-pricing/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "東京駅から上越新幹線でガーラ湯沢駅へ（スキー場直結、公式記載で最速71分）。越後湯沢駅で下車した場合は無料シャトルバスで約10分。",
+    "train_en": "Joetsu Shinkansen from Tokyo Station to Gala-Yuzawa Station, which connects directly to the ski area (fastest 71 min per the official site). From Echigo-Yuzawa Station, a free shuttle bus takes about 10 min.",
+    "car_ja": "関越自動車道 湯沢ICから約3km（約5分）。",
+    "car_en": "Kan-etsu Expressway to Yuzawa IC, then about 3 km (about 5 min).",
+    "source": "https://gala.co.jp/winter/access/"
+  },
+  "elevation": {
+    "base_m": 358,
+    "top_m": 1181,
+    "source": "https://gala.co.jp/winter/gelande/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（ゲレンデ、料金ページ）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイト（ゲレンデ、料金ページ）に記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://gala.co.jp/winter/",
+    "https://gala.co.jp/winter/hours-pricing/",
+    "https://gala.co.jp/winter/gelande/",
+    "https://gala.co.jp/winter/access/",
+    "https://gala.co.jp/winter/?p=64",
+    "https://gala.co.jp/cmsw/wp-content/uploads/2026/11/2027ウィンターシーズンの営業について20261119-1.pdf"
+  ]
+}

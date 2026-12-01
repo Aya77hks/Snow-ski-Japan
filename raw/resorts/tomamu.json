@@ -1,0 +1,93 @@
+{
+  "id": "tomamu",
+  "name_ja": "星野リゾート トマム",
+  "name_en": "Hoshino Resorts Tomamu",
+  "prefecture_ja": "北海道",
+  "area_ja": "占冠村トマム",
+  "area_en": "Tomamu, Shimukappu",
+  "official_url": "https://www.snowtomamu.jp/winter/",
+  "address_ja": "〒079-2204 北海道勇払郡占冠村中トマム",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式サイトでスキー場の営業期間を2026年12月1日～2027年4月5日と案内（12月1日オープン）。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-01",
+    "close": "2027-04-05",
+    "note_ja": "スキー場営業期間2026年12月1日～2027年4月5日。4/1～4/5は一部のリフトのみ運行。",
+    "source": "https://www.snowtomamu.jp/winter/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "9:00-15:30",
+    "note_ja": "リフトごと・期間ごとに異なる。雲海ゴンドラ・トマムエキスプレスは主に9:00～15:30（ゴンドラは12/1～25と4/1～5は9:00～15:00）、パウダーエキスプレス9:30～15:30、ロマンスチェア9:00～16:00（12/26～3/31は16:30）、ニポチェア9:00～16:00（12/26～3/31は17:00）、タワーエキスプレス8:45～15:30（12/26～3/31は18:00）。",
+    "source": "https://www.snowtomamu.jp/winter/ski/ski-slope/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "〜18:00",
+    "note_ja": "2026-27ゲレンデマップ（PDF）にタワー側の「ナイターゲレンデ」を表示。タワーエキスプレスは12/26～3/31に8:45～18:00運行、窓口のアフター15券は12/26～3/28の15:00～18:00利用可。ナイター開始時刻の明記はなし。",
+    "source": "https://www.snowtomamu.jp/winter/ski/ski-slope/"
+  },
+  "courses": {
+    "count": 29,
+    "note_ja": "公式「全29コース」。最長滑走距離4,200m、最大斜度35度。",
+    "source": "https://www.snowtomamu.jp/winter/ski/ski-slope/"
+  },
+  "difficulty": {
+    "beginner_pct": 38,
+    "intermediate_pct": 48,
+    "advanced_pct": 14,
+    "original_ja": "全29コース（上級4コース・中級14コース・初級10コース・初心1コース）",
+    "note_ja": "公式はコース数のみ掲載。初心1コースを初級に合算（11コース）し、全29コースに対する割合を整数に四捨五入。",
+    "source": "https://www.snowtomamu.jp/winter/ski/ski-slope/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "滑走可能用具の明示的な規定ページは見当たらないが、公式サイトでゲレンデのコースを滑るスノーボードレッスン（レベル別）とスノーボードレンタルを提供。",
+    "source": "https://www.snowtomamu.jp/winter/ski/lesson/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 5000,
+    "price_max_jpy": 9500,
+    "variable": true,
+    "note_ja": "大人(12～59歳)1日券の窓口料金。通常の1日券9,500円、アーリーシーズン1日券（12/1～12/20利用）・スプリングシーズン1日券（3/29～4/5利用）5,000円の期間別料金。WEB料金は大人(12歳以上)9,200円（アーリー・スプリング5,000円）で、「WEB販売の価格変更はございません」と記載（変動価格制ではない）。ICカード保証金なし。",
+    "source": "https://www.snowtomamu.jp/winter/ski/ticket/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "羽田空港から新千歳空港へ空路（所要時間は公式ページに記載なし）。新千歳空港から予約制バスライナー（北海道アクセスネットワーク予約、片道大人6,000円、2026/12/1～2027/3/30運行）でトマムへ（所要時間の記載なし）。JR利用時は特急でトマム駅（特急のみ停車・全席指定）へ、シャトルバスでトマム ザ・タワーまで約5分、リゾナーレトマムまで約10分。",
+    "train_en": "Fly from Haneda to New Chitose Airport (flight time not stated on the official site). Take the reservation-only bus liner from New Chitose to Tomamu (booked via Hokkaido Access Network; 6,000 yen one way; runs 2026/12/1-2027/3/30; travel time not stated). By rail, take a JR limited express to Tomamu Station (limited expresses only, all seats reserved), then the shuttle: about 5 min to Tomamu The Tower, about 10 min to Risonare Tomamu.",
+    "car_ja": "最寄りは道東自動車道トマムIC（公式ページで言及、新千歳・札幌方面からの経路・所要時間の記載なし）。旭川・富良野方面からは国道38号線で南富良野町落合へ、道道1117号線経由（公式表記「南富良野町落合より道道約1時間」）。",
+    "car_en": "The nearest exit is Tomamu IC on the Doto Expressway (mentioned on the official site; no route or time from New Chitose/Sapporo given). From Asahikawa/Furano, take Route 38 to Ochiai in Minamifurano, then Prefectural Road 1117 (stated as about 1 h on prefectural roads from Ochiai).",
+    "source": "https://www.snowtomamu.jp/winter/access/"
+  },
+  "elevation": {
+    "base_m": 586,
+    "top_m": 1171,
+    "source": "https://www.snowtomamu.jp/winter/ski/ski-slope/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（スキー場・ゲレンデページ）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.snowtomamu.jp/winter/",
+    "https://www.snowtomamu.jp/winter/ski/",
+    "https://www.snowtomamu.jp/winter/ski/ski-slope/",
+    "https://www.snowtomamu.jp/winter/ski/ticket/",
+    "https://www.snowtomamu.jp/assets/ski/pdf/areamap/map2627-jp-02.pdf",
+    "https://www.snowtomamu.jp/winter/ski/lesson/",
+    "https://www.snowtomamu.jp/winter/ski/rental/",
+    "https://www.snowtomamu.jp/winter/access/",
+    "https://www.snowtomamu.jp/winter/access/considerations.php",
+    "https://www.snowtomamu.jp/bus_26w/"
+  ]
+}

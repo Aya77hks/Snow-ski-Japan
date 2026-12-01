@@ -1,0 +1,92 @@
+{
+  "id": "kiroro",
+  "name_ja": "キロロリゾート",
+  "name_en": "Kiroro Resort",
+  "prefecture_ja": "北海道",
+  "area_ja": "赤井川村",
+  "area_en": "Akaigawa",
+  "official_url": "https://www.kiroro.co.jp/ja/",
+  "address_ja": "〒046-0593 北海道余市郡赤井川村常盤128番地1",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式トップページで「26-27シーズンは11月28日より営業スタート」と案内（スキー場名称：キロロスノーワールド）。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-11-28",
+    "close": "2027-05-05",
+    "note_ja": "期間区分：初滑りシーズン2026/11/28～12/11、ハイシーズン12/12～2027/4/11、春シーズン4/12～5/5。リフト料金ページでは終了日（5/5）に「※予定」表記。",
+    "source": "https://www.kiroro.co.jp/ja/operating_hours/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "9:00-15:30",
+    "note_ja": "ハイシーズンの主要リフトは9:00～15:30（2/13以降は16:00まで）。ゲートウェイエクスプレス（ゴンドラキャビン）は8:30～16:15（2/13以降16:30）。初滑りシーズンは9:00～15:30、春シーズンは8:30～15:00。積雪状況で運行リフトが変わる場合あり。",
+    "source": "https://www.kiroro.co.jp/ja/operating_hours/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "〜19:00",
+    "note_ja": "2026/12/12(土)～2027/3/31(水)、センターエクスプレスのみ19:00まで運行（同リフトは9:00から通し運行で、ナイター開始時刻の明記なし）。4月以降は16:00まで。ナイター券 大人3,000円。",
+    "source": "https://www.kiroro.co.jp/wp-content/themes/kiroro_new_v2/doc/skiguide-2026-27-en.pdf"
+  },
+  "courses": {
+    "count": 23,
+    "note_ja": "ゲレンデマップおよび2026-27スキーガイドで「全23コース」（最長4,050m）。別にツリーランエリア4か所。トップページの運行状況表示は「24 Trail」と集計が異なる。",
+    "source": "https://www.kiroro.co.jp/ja/guide_map/"
+  },
+  "difficulty": {
+    "beginner_pct": 14,
+    "intermediate_pct": 44,
+    "advanced_pct": 42,
+    "original_ja": "Beginner (14%) / Intermediate (44%) / Advanced (42%)",
+    "note_ja": "2026-27スキーガイド（英語版PDF）のコース図凡例に記載の比率をそのまま採用。なおWebのゲレンデマップの難易度別一覧はコース数で初級6・中級8・上級9（計23）であり、比率の基準（距離等）は明記なし。",
+    "source": "https://www.kiroro.co.jp/wp-content/themes/kiroro_new_v2/doc/skiguide-2026-27-en.pdf"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "スキー場約款で「スキー又はスノーボードの用具を装着」した利用者がリフト乗車可と規定。ゲレンデ滑走時はリーシュコード装着必須。",
+    "source": "https://www.kiroro.co.jp/ja/policy/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 5800,
+    "price_max_jpy": 9200,
+    "variable": true,
+    "note_ja": "大人(19～64歳)1日券のマウンテンセンター券売所での通常料金。ハイシーズン（12/12～4/11）9,200円、初滑り・春シーズン5,800円の期間別固定料金で、変動価格制の記載はなし。WEBストア購入は通常料金の5%引き。別途リフトカード（RFID/KIROCA）保証金500円が必要（返却時返金）。",
+    "source": "https://www.kiroro.co.jp/ja/lift_price/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "羽田空港から新千歳空港へ空路約100分。新千歳空港からJR（快速エアポート）で小樽築港駅へ約70分、タクシーで約40分。または札幌駅・札幌市内ホテル発の予約制「キロロスキーバス」で約100～130分。",
+    "train_en": "Fly from Haneda to New Chitose Airport (about 100 min). Take JR (Rapid Airport) to Otaru-Chikko Station (about 70 min), then a taxi (about 40 min). Alternatively, the reservation-only Kiroro Ski Bus from Sapporo Station / downtown Sapporo hotels takes about 100-130 min.",
+    "car_ja": "新千歳空港ICから道央自動車道・札樽自動車道で朝里ICへ、道道1号線・国道393号線経由でキロロへ。新千歳空港ICから約90分（札幌西ICから約60分、朝里ICから約30分）。",
+    "car_en": "From New Chitose Airport IC take the Do-o and Sapporo-Otaru Expressways to Asari IC, then Prefectural Road 1 and Route 393 to Kiroro; about 90 min from New Chitose Airport IC (about 60 min from Sapporo-Nishi IC, about 30 min from Asari IC).",
+    "source": "https://www.kiroro.co.jp/wp-content/themes/kiroro_new_v2/doc/skiguide-2026-27-en.pdf"
+  },
+  "elevation": {
+    "base_m": 520,
+    "top_m": 1180,
+    "source": "https://www.kiroro.co.jp/wp-content/themes/kiroro_new_v2/doc/skiguide-2026-27-en.pdf"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト・2026-27スキーガイドに記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.kiroro.co.jp/ja/",
+    "https://www.kiroro.co.jp/ja/lift_price/",
+    "https://www.kiroro.co.jp/ja/operating_hours/",
+    "https://www.kiroro.co.jp/ja/guide_map/",
+    "https://www.kiroro.co.jp/ja/access-winter/",
+    "https://www.kiroro.co.jp/ja/why_kiroro/",
+    "https://www.kiroro.co.jp/download/",
+    "https://www.kiroro.co.jp/ja/policy/",
+    "https://www.kiroro.co.jp/wp-content/themes/kiroro_new_v2/doc/skiguide-2026-27-en.pdf"
+  ]
+}

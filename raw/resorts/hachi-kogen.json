@@ -1,0 +1,94 @@
+{
+  "id": "hachi-kogen",
+  "name_ja": "ハチ高原スキー場",
+  "name_en": "Hachi Kogen Ski Resort",
+  "prefecture_ja": "兵庫県",
+  "area_ja": "養父",
+  "area_en": "Yabu",
+  "official_url": "https://www.hachi-hachikita.co.jp/hachi/",
+  "address_ja": "兵庫県養父市丹戸字西横角909-1（ハチ事務所）",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式サイト（ハチ・ハチ北共通サイト、フッター表記 HACHIBUSE DEVELOPMENT CO.,LTD.）で「2026-2027 ハチ・ハチ北 早割リフト券」「2026-2027 シーズン券」を販売しており、今季営業予定と判断。ただしオープン日の告知は11/30時点で未確認（ハチ高原トップのゲレンデ状況欄はプレースホルダー表示）。ハチ北高原スキー場（香美町）とはリフト券共通（山頂の連絡コースが開放時のみ行き来可）だが別スキー場。",
+  "season": {
+    "season": "2026/27",
+    "open": null,
+    "close": null,
+    "note_ja": "2026-27シーズンの営業開始・終了日は公式サイトに未掲載。FAQでは「例年、営業期間は、12月下旬～3月下旬・4月の1週目の日曜日くらいまでを予定」。",
+    "source": "https://www.hachi-hachikita.co.jp/qa/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-16:40",
+    "note_ja": "リフト運行ページ（シーズン表記なし）では平日の始発8:30（林間ペア・ファミリートリプル）、土日祝は8:00、最終16:40（リフトにより16:00～16:40）。FAQでは「8：30(土日祝は8:00)～16：50」と記載があり終了時刻に差異あり。",
+    "source": "https://www.hachi-hachikita.co.jp/hachi/lift.html"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": false,
+    "hours": null,
+    "note_ja": "FAQ「ナイター営業はありますか？」に「行っておりません。」と回答（ハチ・ハチ北共通FAQ）。",
+    "source": "https://www.hachi-hachikita.co.jp/qa/"
+  },
+  "courses": {
+    "count": 14,
+    "note_ja": "ハチ高原トップページの「多彩な14のコースゲレンデ」。ゲレンデページの滑走状況表も14項目（コース10＋特設エリア4：THE PARKS、ミニデュアルスラローム、スノーランド、ハチキッズパーク）。別に積雪時のみ開放の「幻の上級エリア」2か所あり。",
+    "source": "https://www.hachi-hachikita.co.jp/hachi/"
+  },
+  "difficulty": {
+    "beginner_pct": 67,
+    "intermediate_pct": 17,
+    "advanced_pct": 17,
+    "original_ja": "初級8／中級2／幻の上級エリア2（ハイランドビューエリア、スーパースターエリア：積雪たっぷりの時のみ開放）／特設エリア4",
+    "note_ja": "公式に割合の掲載はないため、ゲレンデページの難易度表示から本数を数えて整数％を算出（特設エリアを除く12、四捨五入のため合計101）。上級エリア2か所を除くと初級80％・中級20％・上級0％。",
+    "source": "https://www.hachi-hachikita.co.jp/hachi/slope.html"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "スノーボード可の明示的な一文はないが、FAQ（サイト名「スノボー・スキーを楽しむ」）やゲレンデページ（ミニデュアルスラロームは「スキーでもスノボでも」、THE PARKS）でスノーボード利用を前提に案内。滑走禁止の記載は見当たらない。",
+    "source": "https://www.hachi-hachikita.co.jp/hachi/slope.html"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 5000,
+    "price_max_jpy": 6000,
+    "variable": true,
+    "note_ja": "ハチ・ハチ北共通の大人ICリフト1日券。平日用5,000円、全日用（土日祝及び12/31～1/3）6,000円の曜日区分料金（変動価格の表記ではない）。2026-2027早割（WEB限定・Winter Plusで12/13まで）は全日用4,800円、平日用3,900円。ICキーカードの保証金500円が別途必要。料金ページ自体にはシーズン表記がないが、2026-2027早割ページの通常価格と一致。",
+    "source": "https://www.hachi-hachikita.co.jp/ticket/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "公式サイトに東京からの経路の記載はなく、大阪・三ノ宮・京都からの案内のみ。大阪からJR特急（福知山線経由）で八鹿駅まで約2時間20分、八鹿駅から全但バスで鉢伏方面へ約55分（土日祝は運休便あり）。丹戸民宿街から林間ペアリフト乗り場までハチ高原行き無料直行バスあり。",
+    "train_en": "The official site gives no route from Tokyo; it covers departures from Osaka, Sannomiya and Kyoto. From Osaka, take a JR limited express (via the Fukuchiyama Line) to Yoka Station (about 2 hours 20 minutes), then a Zentan bus toward Hachibuse (about 55 minutes; some runs do not operate on weekends/holidays). A free direct bus runs from the Tando minshuku area to the Rinkan pair lift.",
+    "car_ja": "北近畿豊岡自動車道「八鹿氷ノ山IC」から約30分（国道9号経由）。大阪方面からは中国道・舞鶴若狭道・北近畿豊岡道経由。東京・大阪からの所要時間の記載なし。積雪時はチェーン装着の案内あり。",
+    "car_en": "About 30 minutes from Yoka-Hyonosen IC on the Kita-Kinki Toyooka Expressway (via Route 9). From the Osaka area, use the Chugoku, Maizuru-Wakasa and Kita-Kinki Toyooka Expressways. No travel time from Tokyo or Osaka is given. Chains are required when roads are snowy.",
+    "source": "https://www.hachi-hachikita.co.jp/hachi/access_car.html"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": null,
+    "source": ""
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（FAQ・ゲレンデページ）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.hachi-hachikita.co.jp/",
+    "https://www.hachi-hachikita.co.jp/hachi/",
+    "https://www.hachi-hachikita.co.jp/hachi/rate.html",
+    "https://www.hachi-hachikita.co.jp/ticket/",
+    "https://www.hachi-hachikita.co.jp/hachi/slope.html",
+    "https://www.hachi-hachikita.co.jp/hachi/lift.html",
+    "https://www.hachi-hachikita.co.jp/qa/",
+    "https://www.hachi-hachikita.co.jp/hachi/access.html",
+    "https://www.hachi-hachikita.co.jp/hachi/access_car.html",
+    "https://www.hachi-hachikita.co.jp/hachi/access_train.html",
+    "https://www.hachi-hachikita.co.jp/en/hachi/index.html"
+  ]
+}

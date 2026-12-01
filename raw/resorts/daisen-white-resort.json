@@ -1,0 +1,90 @@
+{
+  "id": "daisen-white-resort",
+  "name_ja": "だいせんホワイトリゾート",
+  "name_en": "Daisen White Resort",
+  "prefecture_ja": "鳥取県",
+  "area_ja": "大山",
+  "area_en": "Daisen",
+  "official_url": "https://daisen-mountain.jp/",
+  "address_ja": "鳥取県西伯郡大山町大山96",
+  "operating_2026_27": true,
+  "operating_note_ja": "【名称・運営変更】アドバンス株式会社（X-Project Group）が2026年4月より「大山スキー場（だいせんホワイトリゾート）」の指定管理を開始し、現在は「大山マウンテンリゾート」として営業（実際の運営は大山町に本社を置く現地子会社が担う予定）。旧公式サイト daisen-resort.jp はHTTP 410（削除済み）で、新公式サイトは daisen-mountain.jp。新公式サイトで2026-2027シーズンの料金を掲載し、12月18日オープン予定と告知（11/30時点は未オープン）。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-18",
+    "close": null,
+    "note_ja": "「今シーズンは12月18日にオープン予定」（積雪状況により変更の場合あり）。終了は「3月下旬までを予定」とされ、具体的な日付は未発表。",
+    "source": "https://daisen-mountain.jp/snow-conditions"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-16:30",
+    "note_ja": "通常の営業時間8:30～16:30（FAQ・料金ページ）。リフトごとに運行時間は異なる（例：N4リフト9:00～16:20）。土日祝・時期による差の記載なし。",
+    "source": "https://daisen-mountain.jp/faq"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": false,
+    "hours": null,
+    "note_ja": "FAQに「当リゾートではナイター営業を行っておりません」と明記（雪情報ページにも同旨）。",
+    "source": "https://daisen-mountain.jp/faq"
+  },
+  "courses": {
+    "count": 8,
+    "note_ja": "公式トップ・FAQ・雪情報ページともに全8コース。",
+    "source": "https://daisen-mountain.jp/snow-conditions"
+  },
+  "difficulty": {
+    "beginner_pct": 38,
+    "intermediate_pct": 38,
+    "advanced_pct": 25,
+    "original_ja": "上級2（チャンピオン、リーゼン）／中上級2（パラダイス、U2）／中級1（中の原）／初級2（テクニクダス、U1）／初級・キッズ1（豪円山ゲレンデ）",
+    "note_ja": "公式に割合の掲載はないため、雪情報ページのコース一覧（8コース）の難易度別本数から整数％を算出（四捨五入のため合計101）。初級＝初級＋初級・キッズ（3）、中級＝中級＋中上級（3）、上級＝上級（2）として集計。中上級を上級に含めた場合は38/13/50。",
+    "source": "https://daisen-mountain.jp/snow-conditions"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "「全面滑走可」の明示はないが、FAQで提携店のスノーボードセットのレンタルを案内し、雪情報ページにスノーボード専門スクールの記載あり。滑走制限の記載は見当たらない。",
+    "source": "https://daisen-mountain.jp/faq"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 6300,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "2026-2027シーズン料金ページの大人1日券6,300円（税込）。窓口・WEBの区別や日付別料金の記載なし（トップページでは「6,300円〜 大人(通常料金)」と表記）。ICカード保証金の記載なし。早割の1日券5枚綴り「大山スペシャル5」は外部販売サイトで11/30まで販売。",
+    "source": "https://daisen-mountain.jp/lift-pricing"
+  },
+  "access_from_tokyo": {
+    "train_ja": "公式サイトに東京からの経路の記載はなし。JR米子駅から日本交通バス「大山寺行き」で約50分、「大山寺」バス停下車。冬期は道路凍結によりバスの遅延・運休あり。米子鬼太郎空港からは車で約50分、またはリムジンバスと路線バス乗継で約90分。",
+    "train_en": "The official site gives no route from Tokyo. From JR Yonago Station, take the Nihon Kotsu bus bound for Daisenji (about 50 minutes) and get off at Daisenji. Winter road icing can delay or cancel buses. From Yonago Kitaro Airport: about 50 minutes by car, or about 90 minutes by limousine bus plus local bus.",
+    "car_ja": "米子自動車道「米子IC」から約15分（国道181号・県道45号経由）。大阪方面からは中国自動車道～米子道経由で約210分。東京からの所要時間の記載なし。",
+    "car_en": "About 15 minutes from Yonago IC on the Yonago Expressway (via Route 181 and Prefectural Route 45). From the Osaka area, about 210 minutes via the Chugoku and Yonago Expressways. No travel time from Tokyo is given.",
+    "source": "https://daisen-mountain.jp/access"
+  },
+  "elevation": {
+    "base_m": 655,
+    "top_m": 1121,
+    "source": "https://daisen-mountain.jp/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（FAQ等）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.daisen-resort.jp/",
+    "https://x-project.group/daisen-white-resort/",
+    "https://daisen-mountain.jp/",
+    "https://daisen-mountain.jp/lift-pricing",
+    "https://daisen-mountain.jp/snow-conditions",
+    "https://daisen-mountain.jp/faq",
+    "https://daisen-mountain.jp/access"
+  ]
+}

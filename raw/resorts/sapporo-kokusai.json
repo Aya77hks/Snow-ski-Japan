@@ -1,0 +1,91 @@
+{
+  "id": "sapporo-kokusai",
+  "name_ja": "札幌国際スキー場",
+  "name_en": "Sapporo Kokusai Ski Resort",
+  "prefecture_ja": "北海道",
+  "area_ja": "札幌市南区定山渓",
+  "area_en": "Jozankei, Minami-ku, Sapporo",
+  "official_url": "https://www.sapporo-kokusai.jp/",
+  "address_ja": "〒061-2301 札幌市南区定山渓937番地先",
+  "operating_2026_27": true,
+  "operating_note_ja": "2026/11/30付の公式お知らせで「絶賛オープン中！」と案内。運営は株式会社札幌リゾート開発公社。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-11-22",
+    "close": "2027-05-05",
+    "note_ja": "営業期間ページの表記は通常期間「2026年11月20日(金)オープン予定～2027年3月31日(水)」、スプリング期間「2027年4月1日(木)～5月5日(水・祝)」。実際のオープン日は公式お知らせの英語文で11月22日(日)9:00と記載（https://www.sapporo-kokusai.jp/news/OPEN-2.html）。",
+    "source": "https://www.sapporo-kokusai.jp/slopes/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "9:00-17:00",
+    "note_ja": "通常期間は全日9:00～17:00（12/31・1/1は15:00まで）、スプリング期間は全日9:00～16:00。シーズン初期は短縮運行（2026/11/30時点のお知らせでスカイキャビン9:00～15:20、エコークワッドリフト9:10～15:20）。",
+    "source": "https://www.sapporo-kokusai.jp/slopes/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": false,
+    "hours": null,
+    "note_ja": "公式の営業時間は全日9:00～17:00（スプリング期間9:00～16:00）で、ナイター営業・ナイター券の記載なし。「ナイターなし」と明示した文言は確認できず、営業時間の記載から判断。",
+    "source": "https://www.sapporo-kokusai.jp/slopes/"
+  },
+  "courses": {
+    "count": 7,
+    "note_ja": "公式「全7コース」。コース一覧には別に「初心者・そりコース」（初級表記、距離・斜度の記載なし）が掲載されているが7コースには含めない。最大滑走距離3.6km。",
+    "source": "https://www.sapporo-kokusai.jp/slopes/"
+  },
+  "difficulty": {
+    "beginner_pct": 29,
+    "intermediate_pct": 43,
+    "advanced_pct": 29,
+    "original_ja": "初級2（林間・メルヘン）・中級3（ウッディ・スイング・ファミリー）・上級2（エコー・ダウンヒル）",
+    "note_ja": "公式はコースごとの難易度のみ掲載。全7コースに対する割合を算出し四捨五入（2/7, 3/7, 2/7）したため合計は101%。初心者・そりコースは除外。",
+    "source": "https://www.sapporo-kokusai.jp/slopes/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "「ゲレンデ滑走可能用具について」でスノーボードを滑走可能用具として掲載（エッジ付き・立ち乗り・流れ止め付き等の基準あり）。",
+    "source": "https://www.sapporo-kokusai.jp/criteria/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 6500,
+    "price_max_jpy": 7000,
+    "variable": true,
+    "note_ja": "一般(大人)1日券の窓口価格。通常期間（2026/11/20～2027/3/31）7,000円、スプリング期間（4/1～5/5）6,500円の期間別固定料金で、変動価格制の記載はなし。WEB購入は6,700円／6,200円。別途ICカード保証金500円（返却時返金）。",
+    "source": "https://www.sapporo-kokusai.jp/price/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "羽田空港から新千歳空港へ空路（公式アクセスページに記載なし）。札幌駅エリアから予約制直行バス「国際スキー場ダイレクト便」（JTB、2026年12月下旬～2027年3月上旬運行）で約80分。ほかに札幌都心・定山渓温泉から北海道中央バス・じょうてつバスの「国際スキー場線」あり。新千歳空港発の直行バス、および空港～札幌間の移動手段・時間は公式ページに記載なし。",
+    "train_en": "Fly from Haneda to New Chitose Airport (not covered on the official access page). From the Sapporo Station area, the reservation-only Kokusai Ski Resort Direct bus (JTB, late Dec 2026 to early Mar 2027) takes about 80 min; the Chuo Bus / Jotetsu Bus Kokusai Ski Resort Line also runs from central Sapporo and Jozankei Onsen. No direct airport bus, and no airport-to-Sapporo leg, is described on the official page.",
+    "car_ja": "朝里ICから道道1号線（小樽定山渓線）で約20分。札幌中心部から約60分、新千歳空港から約100分。朝里ループ橋～定山渓朝日橋間は冬期（11月上旬～4月中旬）19:00～翌7:00夜間通行止め。高速道路名の記載はなし。",
+    "car_en": "About 20 min from Asari IC via Prefectural Road 1 (Otaru-Jozankei Line); about 60 min from central Sapporo and about 100 min from New Chitose Airport. The Asari Loop Bridge-Jozankei Asahi Bridge section is closed 19:00-7:00 in winter (early Nov to mid-Apr). The page does not name the expressway.",
+    "source": "https://www.sapporo-kokusai.jp/access/"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": null,
+    "source": null
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（ゲレンデ情報・楽しみ方・施設案内）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.sapporo-kokusai.jp/",
+    "https://www.sapporo-kokusai.jp/slopes/",
+    "https://www.sapporo-kokusai.jp/news/OPEN-2.html",
+    "https://www.sapporo-kokusai.jp/price/",
+    "https://www.sapporo-kokusai.jp/access/",
+    "https://www.sapporo-kokusai.jp/criteria/",
+    "https://www.sapporo-kokusai.jp/facilities/",
+    "https://www.sapporo-kokusai.jp/slopes/howtoenjoy.php"
+  ]
+}

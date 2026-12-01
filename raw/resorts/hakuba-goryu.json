@@ -1,0 +1,96 @@
+{
+  "id": "hakuba-goryu",
+  "name_ja": "白馬五竜スキー場",
+  "name_en": "Hakuba Goryu",
+  "prefecture_ja": "長野県",
+  "area_ja": "白馬",
+  "area_en": "Hakuba",
+  "official_url": "https://www.hakubagoryu.jp/",
+  "address_ja": "長野県北安曇郡白馬村神城22184-10（エスカルプラザ／五竜ベースセンター）",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式サイトのトップに「2026-27シーズン営業中！ゴンドラも運行中！」と表示。公式サイト上の名称は「エイブル白馬五竜」、運営会社は株式会社五竜。公式サイトは2026年11月4日にリニューアルされドメインが hakubagoryu.jp に変更（旧 hakubagoryu.com / hakubaescal.com からリダイレクト）。隣接するHakuba47マウンテンリゾートとはリフト券（ナイター券を除く）が共通で、山頂から滑り込みで行き来できる。本ファイルの数値は白馬五竜側（アルプス平・とおみ・いいもり）のもの。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-11-21",
+    "close": null,
+    "note_ja": "2026-27シーズンの営業開始日は11月21日に決定（とおみ第一リフトエリアから滑走可）。終了日は未発表。FAQによると例年、とおみゲレンデは4月第1週頃まで、山頂のアルプス平ゲレンデはゴールデンウィークまで営業。",
+    "source": "https://www.hakubagoryu.jp/information/news/7649/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-16:00",
+    "note_ja": "11月30日からの運行時間（リフトごとに異なる）：とおみ第1ペアリフト 8:30～16:00、ゴンドラ 8:30～15:00（下り最終16:00）、Alps第1ペアリフト 8:45～15:30。天候・積雪により変更あり。年末年始と1～3月の土日祝などは、とおみゲレンデ・スカイフォーリフトで早朝7:00からのサンライズ営業あり。",
+    "source": "https://www.hakubagoryu.jp/information/news/12418/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "18:00-21:30",
+    "note_ja": "期間は2026年12月19日～2027年3月下旬（予定）。とおみゲレンデ・いいもりゲレンデで実施（いいもりは21:20まで）。2027年3月3日はイベント貸切のため利用不可。ナイター券は白馬五竜単独（Hakuba47共通券の対象外）。",
+    "source": "https://www.hakubagoryu.jp/ski/gelande/night-skiing/"
+  },
+  "courses": {
+    "count": 23,
+    "note_ja": "FAQの「初心者から上級者まで対応できる23コース」を採用。ただし公式コースガイドページには30項目が掲載され、そのうちルート1～8はHakuba47側のコース（Hakuba47公式ゲレンデ情報で確認）。白馬五竜側は難易度付き17コース＋ツリーエリア・パーク等5項目の計22項目。別ページ（はじめての方へ）には「2つのスキー場、全24コース」との記載もあり、公式内で数字が一致しない。",
+    "source": "https://www.hakubagoryu.jp/faq/"
+  },
+  "difficulty": {
+    "beginner_pct": 29,
+    "intermediate_pct": 41,
+    "advanced_pct": 29,
+    "original_ja": "初級者コース5／中級者コース7／上級者コース3／超上級者コース2（白馬五竜側のみ）",
+    "note_ja": "公式に割合の掲載はないため、コースガイドページの難易度別コース数（Hakuba47のルート1～8とツリーエリア・パーク等の難易度表示なし項目を除く17コース）から整数％を算出（四捨五入のため合計99）。上級＝上級者コース＋超上級者コース。",
+    "source": "https://www.hakubagoryu.jp/ski/gelande/course-map/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "「全面滑走可」という明示的な記載は見当たらないが、公式サイトでスキー・スノーボードのレッスン案内、スノーボードレンタル、パーク（五竜プレイグラウンド）を案内している。",
+    "source": "https://www.hakubagoryu.jp/first-time-winter/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 10000,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "チケットセンター窓口の大人（23～64歳）1日券。白馬五竜＆Hakuba47共通券。表示額にICカード保証金500円を含む（返却で返金）。WEB新規購入は9,500円、既存ICカードへのWEBチャージは8,200円。期間限定でWEB早割1日券7,500円（12/15まで）、初滑り1日券（窓口9,000円）、春スキー1日券（WEB8,500円／窓口9,000円）あり。変動価格の記載はなし。",
+    "source": "https://www.hakubagoryu.jp/ski/pricing/lift-tickets/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "東京駅から電車で長野駅へ、長野駅からアルピコバスで白馬五竜（エスカルプラザ）へ。公式の所要時間表記は東京駅から約3時間（長野駅→エスカルプラザのバスは約1.25時間）。最寄駅はJR大糸線神城駅で、12月中旬～3月末は無料シャトルバスあり。",
+    "train_en": "Train from Tokyo Station to Nagano Station, then Alpico bus to Hakuba Goryu (Escal Plaza). The official table gives about 3 hours from Tokyo Station (Nagano Station to Escal Plaza by bus about 1.25 hours). The nearest station is Kamishiro on the JR Oito Line, with free shuttle buses from mid-December to the end of March.",
+    "car_ja": "東京から車で約4時間（約258km）。公式ページには利用する高速道路・出口ICの記載なし。冬季はスタッドレスタイヤ（またはチェーン）必須。",
+    "car_en": "About 4 hours (approx. 258 km) by car from Tokyo. The official page does not name the expressway or exit interchange. Winter tires (or chains) are required in winter.",
+    "source": "https://www.hakubagoryu.jp/getting-here/"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": null,
+    "source": ""
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（FAQ・コースガイド等）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.hakubagoryu.jp/?season=winter",
+    "https://www.hakubagoryu.jp/information/news/7649/",
+    "https://www.hakubagoryu.jp/information/news/12418/",
+    "https://www.hakubagoryu.jp/information/news/",
+    "https://www.hakubagoryu.jp/ski/gelande/night-skiing/",
+    "https://www.hakubagoryu.jp/ski/gelande/course-map/",
+    "https://www.hakubagoryu.jp/ski/pricing/lift-tickets/",
+    "https://www.hakubagoryu.jp/getting-here/",
+    "https://www.hakubagoryu.jp/faq/",
+    "https://www.hakubagoryu.jp/first-time-winter/",
+    "https://www.hakubagoryu.jp/about/company/",
+    "https://www.hakubagoryu.jp/mountain-report-and-forecast/",
+    "https://hakuba47.co.jp/ja/mountain-report"
+  ]
+}

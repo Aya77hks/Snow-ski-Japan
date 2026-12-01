@@ -1,0 +1,90 @@
+{
+  "id": "naeba",
+  "name_ja": "苗場スキー場",
+  "name_en": "Naeba Ski Resort",
+  "prefecture_ja": "新潟県",
+  "area_ja": "湯沢・苗場（湯沢町）",
+  "area_en": "Yuzawa / Naeba (Yuzawa Town)",
+  "official_url": "https://www.princehotels.co.jp/ski/naeba/winter/",
+  "address_ja": "〒949-6292 新潟県南魚沼郡湯沢町三国202",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式サイトに2026-2027シーズンの営業期間（2026/12/18〜2027/4/4）を掲載。運営は西武・プリンスホテルズワールドワイド。苗場ドラゴンドラでかぐらスキー場と連絡（両スキー場で「Mt.Naeba」）。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-18",
+    "close": "2027-04-04",
+    "note_ja": "公式の営業期間：2026年12月18日(金)〜2027年4月4日(日)。苗場ドラゴンドラは2026/12/26〜2027/3/22（予定）、ナイターは2026/12/18〜2027/3/21（予定）。",
+    "source": "https://www.princehotels.co.jp/ski/naeba/winter/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": null,
+    "note_ja": "日本語公式ページの各リフト営業時間欄は「A.M.〜P.M.」と空欄で、2026/27の時間が未掲載。英語公式ページには各リフト時間（例：8:30〜15:30）が載っているがシーズン表記がなく、注記に古い日付が混在するため採用せず。8:00A.M.〜5:00P.M.（ナイター期間は8:30P.M.まで）は電話問い合わせの受付時間であり、リフト時間ではない。",
+    "source": "https://www.princehotels.co.jp/ski/naeba/winter/coursemap/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": null,
+    "note_ja": "ナイター営業期間（予定）：2026/12/18(金)〜2027/3/21(日・祝)。公式FAQに「スキー場トップシーズン中、毎日8:00P.M.まで営業」とあるが開始時刻の記載なし、また2026/27の時間か明記なし。強風・悪天候で休止の場合あり。",
+    "source": "https://www.princehotels.co.jp/ski/naeba/winter/faq/"
+  },
+  "courses": {
+    "count": 24,
+    "note_ja": "公式記載：コース数24、面積134ha、最長滑走距離4,000m、最大斜度32°、標高差889m、リフト12基（ゴンドラ3）。",
+    "source": "https://www.princehotels.co.jp/ski/naeba/winter/coursemap/"
+  },
+  "difficulty": {
+    "beginner_pct": 42,
+    "intermediate_pct": 25,
+    "advanced_pct": 33,
+    "original_ja": "全24コース 1パークで、初級者42％、中級者25％、上級者33％",
+    "note_ja": "公式FAQ掲載の割合。コースマップの各コース表記（初級10・中級6・上級8）とも一致。",
+    "source": "https://www.princehotels.co.jp/ski/naeba/winter/faq/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "公式FAQ「スノーボードは滑れますか？」に「全面滑走可能です。」",
+    "source": "https://www.princehotels.co.jp/ski/naeba/winter/faq/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 9800,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "苗場エリア1日券（正規料金・リフト券売場での価格）おとな9,800円。Seibu Prince Global Rewards会員は9,000円。苗場・かぐら（かぐら・みつまた・田代）共通の「Mt.Naeba 1日券」は11,800円（会員10,800円、ドラゴンドラ乗車可）。小学生以下はリフト無料。料金は税込。",
+    "source": "https://www.princehotels.co.jp/ski/naeba/winter/lift/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "東京駅から上越新幹線で越後湯沢駅（約90分）。東口の湯沢駅前停留所から急行バス（かぐら・苗場スキー場・苗場プリンスホテル行）で苗場スキー場前まで約45分。2026/27の冬期急行バス・路線バスの運行は「決まり次第お知らせ」とされている。",
+    "train_en": "Joetsu Shinkansen from Tokyo Station to Echigo-Yuzawa (about 90 min), then the express bus from the east exit (bound for Kagura / Naeba Ski Resort / Naeba Prince Hotel) to Naeba Ski Resort, about 45 min. The 2026/27 winter express and local bus details are marked as to be announced.",
+    "car_ja": "関越自動車道 湯沢ICから国道17号経由で約30分（約21km）。",
+    "car_en": "Kan-etsu Expressway to Yuzawa IC, then Route 17, about 30 min (about 21 km).",
+    "source": "https://www.princehotels.co.jp/naeba/access/"
+  },
+  "elevation": {
+    "base_m": 900,
+    "top_m": 1789,
+    "source": "https://www.princehotels.com/en/ski/naeba/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（コースマップ、FAQ、英語版ページ）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイト（コースマップ、FAQ、英語版ページ）に記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.princehotels.co.jp/ski/naeba/winter/",
+    "https://www.princehotels.co.jp/ski/naeba/winter/coursemap/",
+    "https://www.princehotels.co.jp/ski/naeba/winter/faq/",
+    "https://www.princehotels.co.jp/ski/naeba/winter/lift/",
+    "https://www.princehotels.co.jp/ski/naeba/winter/info/",
+    "https://www.princehotels.co.jp/naeba/access/",
+    "https://www.princehotels.com/en/ski/naeba/"
+  ]
+}

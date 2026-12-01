@@ -1,0 +1,89 @@
+{
+  "id": "myoko-suginohara",
+  "name_ja": "妙高杉ノ原スキー場",
+  "name_en": "Myoko Suginohara Ski Resort",
+  "prefecture_ja": "新潟県",
+  "area_ja": "妙高（杉野沢）",
+  "area_en": "Myoko (Suginosawa)",
+  "official_url": "https://www.princehotels.co.jp/ski/myoko/winter/",
+  "address_ja": "〒949-2113 新潟県妙高市杉野沢",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式サイトに2026-27シーズンの営業期間（2026/12/19〜2027/3/28）を掲載。今シーズンから駐車可能台数が約1,800台から約370台に減り、駐車場は全日有料（11/30追記）。アクセスページは「2026-27シーズンの情報に更新中」と表示。運営は西武・プリンスホテルズワールドワイド。Ikon Pass対象。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-19",
+    "close": "2027-03-28",
+    "note_ja": "公式の営業期間：2026年12月19日(土)〜2027年3月28日(日)。",
+    "source": "https://www.princehotels.co.jp/ski/myoko/winter/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-16:00",
+    "note_ja": "リフト料金ページのオンシーズン（2026/12/19〜2027/3/28）営業時間8:30A.M.〜4:00P.M.。天候・日照時間などにより変更の場合あり。",
+    "source": "https://www.princehotels.co.jp/ski/myoko/winter/lift/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": null,
+    "hours": null,
+    "note_ja": "公式サイトにナイター営業の記載が見当たらない（営業時間は8:30〜16:00のみ掲載）。「ナイターなし」との明記もないためnull。",
+    "source": "https://www.princehotels.co.jp/ski/myoko/winter/lift/"
+  },
+  "courses": {
+    "count": 16,
+    "note_ja": "公式記載：コース数16、面積90ha、最長滑走距離8,500m、総滑走距離18,660m、最大斜度38°、標高差1,124m、リフト5基。",
+    "source": "https://www.princehotels.co.jp/ski/myoko/winter/coursemap/"
+  },
+  "difficulty": {
+    "beginner_pct": 40,
+    "intermediate_pct": 40,
+    "advanced_pct": 20,
+    "original_ja": "Beginner 40% / Intermediate 40% / Advanced 20%（英語版公式ページ「Difficulty of Terrain」の円グラフ）",
+    "note_ja": "日本語公式ページに割合の掲載はなく、英語版公式ページ（princehotels.com）の円グラフ画像の値を採用。日本語コース一覧16コースの表記（初級8・中級6・上級2）から計算すると50/38/12となり、公表値と一致しない。",
+    "source": "https://www.princehotels.com/en/ski/myoko_kogen/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "「全面滑走可」等の明記は見当たらないが、公式サイトでスキー・スノーボードセットのレンタル、スキー・スノーボードスクールを案内。英語版ページでもスノーボードのレッスン・レンタルを案内。",
+    "source": "https://www.princehotels.co.jp/ski/myoko/winter/info/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 9000,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "リフト・ゴンドラ共通1日券 おとな一般9,000円（窓口・WEBの区別の記載なし。事前購入はWAmazing Snowで案内）。Seibu Prince Global Rewards会員8,200円、シニア・中高生8,400円（会員7,800円）。小学生までは無料。斑尾＆杉ノ原共通「5Days Snow Pass」もあり。",
+    "source": "https://www.princehotels.co.jp/ski/myoko/winter/lift/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "東京駅から北陸新幹線で長野駅（80分）、しなの鉄道北しなの線で妙高高原駅（47分）。妙高高原駅から路線バス杉野沢線で約30分（冬期のみ運行）、またはタクシーで約10分。東京駅から約146分（タクシー利用時）。",
+    "train_en": "Hokuriku Shinkansen from Tokyo Station to Nagano (80 min), then the Shinano Railway Kita-Shinano Line to Myoko-Kogen Station (47 min). From there, the Suginosawa route bus (winter only) takes about 30 min, or a taxi about 10 min. About 146 min in total from Tokyo Station using the taxi.",
+    "car_ja": "練馬ICから関越自動車道・上信越自動車道経由で妙高高原ICまで約187分（約250km）、そこから県道39号で約9分（約6km）。",
+    "car_en": "From Nerima IC via the Kan-etsu and Joshin-etsu Expressways to Myoko-Kogen IC, about 187 min (about 250 km), then Prefectural Route 39, about 9 min (about 6 km).",
+    "source": "https://www.princehotels.co.jp/ski/myoko/winter/access/"
+  },
+  "elevation": {
+    "base_m": 731,
+    "top_m": 1855,
+    "source": "https://www.princehotels.com/en/ski/myoko_kogen/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（コースマップ、料金、英語版ページ）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイト（コースマップ、料金、英語版ページ）に記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.princehotels.co.jp/ski/myoko/winter/",
+    "https://www.princehotels.co.jp/ski/myoko/winter/lift/",
+    "https://www.princehotels.co.jp/ski/myoko/winter/coursemap/",
+    "https://www.princehotels.co.jp/ski/myoko/winter/info/",
+    "https://www.princehotels.co.jp/ski/myoko/winter/access/",
+    "https://www.princehotels.com/en/ski/myoko_kogen/"
+  ]
+}

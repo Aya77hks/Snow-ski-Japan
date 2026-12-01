@@ -1,0 +1,90 @@
+{
+  "id": "takasu-snow-park",
+  "name_ja": "高鷲スノーパーク",
+  "name_en": "Takasu Snow Park",
+  "prefecture_ja": "岐阜県",
+  "area_ja": "郡上・高鷲",
+  "area_en": "Gujo / Takasu",
+  "official_url": "https://www.takasu.gr.jp/",
+  "address_ja": "岐阜県郡上市高鷲町西洞3086-1",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式ゲレンデ情報に「今シーズンのオープンは12月11日(金)を予定」と掲載（2026-11-26時点は滑走不可・オープン前）。2026-2027シーズンの料金も公表済み。運営会社は中部スノーアライアンス株式会社。隣接するダイナランドとの共通リフト券あり。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-11",
+    "close": null,
+    "note_ja": "オープンは2026年12月11日(金)予定。終了日は公式サイトに未掲載（トップページに「エリア最長の営業期間」「3月以降もまだまだハイシーズン」との記載のみ）。",
+    "source": "https://www.takasu.gr.jp/condition/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:00-16:30",
+    "note_ja": "料金ページに「全日 8:00～16:30」（平日・土日祝とも同じ）。天候・積雪等により予告なく短縮の場合あり。FAQによるリフト別運行時間はSPゴンドラ8:00～16:00、パノラマクワッド8:00～16:30、ダイヤモンドクワッド8:15～16:15、チャンピオンクワッド8:00～16:30。",
+    "source": "https://www.takasu.gr.jp/charge/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": false,
+    "hours": null,
+    "note_ja": "FAQに「高鷲スノーパークではナイター営業はありません」と明記。ナイターは隣接のダイナランドを案内（シーズン券のナイターオプションはダイナランドで18:00～23:00）。",
+    "source": "https://www.takasu.gr.jp/faq/"
+  },
+  "courses": {
+    "count": 13,
+    "note_ja": "FAQの「全13コース」。ゲレンデページにも13コースが掲載。",
+    "source": "https://www.takasu.gr.jp/faq/"
+  },
+  "difficulty": {
+    "beginner_pct": 42,
+    "intermediate_pct": 30,
+    "advanced_pct": 28,
+    "original_ja": "初級42％、中級30％、上級28％",
+    "note_ja": "FAQに掲載のコース比率をそのまま採用。",
+    "source": "https://www.takasu.gr.jp/faq/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "FAQに「全日、全コース滑走可能です。（エキサイティングＡコースのスクール利用時を除く）」と記載。",
+    "source": "https://www.takasu.gr.jp/faq/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 6400,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "2026-2027シーズン料金ページの大人1日券（高鷲スノーパーク＋ダイナランド共通券、8:00～16:30）。窓口・WEBの価格差の記載なし。変動価格の記載なし。ICカード預り金500円が別途必要（返却時返金）。午後券5,200円、2日券10,600円。",
+    "source": "https://www.takasu.gr.jp/charge/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "公式サイトに東京からの公共交通ルートの記載はなく、名古屋・岐阜・関西等からの案内のみ。名古屋（名鉄バスセンター）から岐阜バス高速バス白川郷線で「高速ひるがの高原」まで約1時間40分、そこから無料のタカススノーシャトルバス（2026年12月19日～2027年3月22日運行）でスキー場へ。",
+    "train_en": "The official site gives no public-transport route from Tokyo, only routes from Nagoya, Gifu, Kansai, etc. From Nagoya (Meitetsu Bus Center), take the Gifu Bus Shirakawa-go highway bus to the Kosoku Hirugano Kogen stop (about 1 hour 40 minutes), then the free Takasu Snow Shuttle Bus (operating Dec 19, 2026 - Mar 22, 2027) to the resort.",
+    "car_ja": "東海北陸自動車道「高鷲IC」から約10分（ETC専用の「ひるがの高原スマートIC」からは約15分）。東京からの所要時間の記載なし。スタッドレスタイヤ・チェーン必携。",
+    "car_en": "About 10 minutes from Takasu IC on the Tokai-Hokuriku Expressway (about 15 minutes from the ETC-only Hirugano Kogen Smart IC). No travel time from Tokyo is given. Winter tires and chains are required.",
+    "source": "https://www.takasu.gr.jp/access/"
+  },
+  "elevation": {
+    "base_m": null,
+    "top_m": 1550,
+    "source": "https://www.takasu.gr.jp/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（FAQ等）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.takasu.gr.jp/",
+    "https://www.takasu.gr.jp/condition/",
+    "https://www.takasu.gr.jp/charge/",
+    "https://www.takasu.gr.jp/gelande/",
+    "https://www.takasu.gr.jp/access/",
+    "https://www.takasu.gr.jp/faq/",
+    "https://www.takasu.gr.jp/company/"
+  ]
+}

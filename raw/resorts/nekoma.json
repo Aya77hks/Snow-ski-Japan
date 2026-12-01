@@ -1,0 +1,91 @@
+{
+  "id": "nekoma",
+  "name_ja": "星野リゾート ネコマ マウンテン",
+  "name_en": "Hoshino Resorts NEKOMA Mountain",
+  "prefecture_ja": "福島県",
+  "area_ja": "磐梯・裏磐梯（磐梯町／北塩原村）",
+  "area_en": "Bandai / Urabandai (Bandai Town / Kitashiobara Village)",
+  "official_url": "https://www.nekoma.co.jp/",
+  "address_ja": "南エリア（旧アルツ磐梯）：〒969-3302 福島県耶麻郡磐梯町大字更科清水平6838-68／北エリア（旧猫魔スキー場）：〒969-2701 福島県耶麻郡北塩原村桧原猫魔山1163",
+  "operating_2026_27": true,
+  "operating_note_ja": "2026-27シーズン営業中（公式の営業期間は北エリア2026/11/28〜）。公式トップに「12/1(火)は北塩原村内の計画停電のため北エリア終日クローズ、12/2(水)より再オープン」と掲載（11/30 18:05更新）。南エリアは2026/12/12から。旧アルツ磐梯（南）と旧猫魔スキー場（北）が連結した一つのスキー場。南エリアの所在地は公式住所では磐梯町（依頼文の猪苗代町ではない）。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-11-28",
+    "close": "2027-05-09",
+    "note_ja": "公式記載の営業期間：北エリア2026/11/28(土)〜2027/5/9(日)、南エリア2026/12/12(土)〜2027/4/4(日)。積雪等で変更の可能性あり。",
+    "source": "https://www.nekoma.co.jp/liftguide/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-15:30",
+    "note_ja": "〜2027/3/26は日中8:30〜15:30。2027/3/27以降の北エリアは平日7:30〜14:30、土日祝5:55〜14:30（春営業）。リフトごとに運行時間が異なる（例：霧氷チェア8:50〜14:50、ホワイトバレーチェア8:40〜15:50）。アルツエクスプレスのファーストライドは8:15〜（別料金）。",
+    "source": "https://www.nekoma.co.jp/qa/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "16:30-20:00",
+    "note_ja": "開催日は2027/1/9, 1/10, 1/16, 1/23, 1/30, 2/6, 2/13, 2/20, 2/27, 3/6の計10日のみ。南エリアのみ（アルツエクスプレス、ズナイ1・2コース約2km、ハイクアップパーク）。15:30〜16:30は圧雪のため休止。ナイター券2,500円、当日1日券・午後券保有者は＋1,000円。",
+    "source": "https://www.nekoma.co.jp/feature/nightski/"
+  },
+  "courses": {
+    "count": 33,
+    "note_ja": "公式「ゲレンデ情報」に33コース、ゲレンデ面積189ha、リフト13基（ペア10・クワッド3）と記載。ただしリフト＆コースガイドのコース一覧にはパーク・ツリーランを除いて37項目（ズナイ1下部、ダット上部/下部、ブラックバレー2迂回路などの区間別項目を含む）が掲載されている。",
+    "source": "https://www.nekoma.co.jp/liftguide/"
+  },
+  "difficulty": {
+    "beginner_pct": 24,
+    "intermediate_pct": 43,
+    "advanced_pct": 33,
+    "original_ja": "コース一覧（パーク・ツリーラン・その他アイテムを除く37項目）のレベル表記：初級9、中級16、上級12",
+    "note_ja": "公式に割合の掲載はなく、リフト＆コースガイドの各コースのレベル表記を数えて算出（最大剰余法で整数化）。一覧の項目数37は公式コース数33と一致しないため参考値。",
+    "source": "https://www.nekoma.co.jp/liftguide/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "公式の「リフト乗車可能な道具」「滑走可能用具」にスノーボードが明記されている。",
+    "source": "https://www.nekoma.co.jp/qa/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 6500,
+    "price_max_jpy": null,
+    "variable": false,
+    "note_ja": "窓口販売「通常1日券」大人6,500円（日中営業のみ、ファーストライド・ナイター不可）。別途ICカード保証金500円（返却時返金）。公式WEB SHOPのWEB割1日券は5,900円（2026/12/14〜）、早割1日券4,400円（〜2026/12/13）。シニア（60歳以上）窓口6,000円。窓口券の欄に販売期間「2026/11/4～12/13」と表記があるが誤記の可能性あり。",
+    "source": "https://www.nekoma.co.jp/price/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "東京駅から新幹線で郡山駅へ。郡山駅から南エリア行きシャトルバス（有料・要予約、高速道路経由で約70分、2026/12/12〜2027/4/4運行）。公式記載では東京駅から新幹線で約2.5時間。",
+    "train_en": "Shinkansen from Tokyo Station to Koriyama Station, then the paid, reservation-only shuttle bus to the South Area (about 70 min via expressway; runs Dec 12, 2026 to Apr 4, 2027). The official site says about 2.5 hours from Tokyo Station by Shinkansen.",
+    "car_ja": "東北自動車道・磐越自動車道経由、最寄りの磐梯河東ICから約15分で南エリア。公式記載では都内から南エリアまで約3時間半。",
+    "car_en": "Via the Tohoku and Ban-etsu Expressways; about 15 min from the nearest exit, Bandai-Kawahigashi IC, to the South Area. The official site says about 3.5 hours from central Tokyo to the South Area.",
+    "source": "https://www.nekoma.co.jp/access/"
+  },
+  "elevation": {
+    "base_m": 700,
+    "top_m": 1338,
+    "source": "https://www.nekoma.co.jp/liftguide/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（トップ、リフト＆コースガイド、よくある質問）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイト（トップ、リフト＆コースガイド、よくある質問）に記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.nekoma.co.jp/",
+    "https://www.nekoma.co.jp/liftguide/",
+    "https://www.nekoma.co.jp/qa/",
+    "https://www.nekoma.co.jp/price/",
+    "https://www.nekoma.co.jp/feature/nightski/",
+    "https://www.nekoma.co.jp/access/",
+    "https://www.nekoma.co.jp/feature/welcome/",
+    "https://www.nekoma.co.jp/feature/26-27season/"
+  ]
+}

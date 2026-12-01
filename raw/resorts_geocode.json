@@ -1,0 +1,494 @@
+{
+    "gsi:長野県北安曇郡白馬村大字北城5713":  {
+                                   "geometry":  {
+                                                    "coordinates":  [
+                                                                        137.838608,
+                                                                        36.708416
+                                                                    ],
+                                                    "type":  "Point"
+                                                },
+                                   "type":  "Feature",
+                                   "properties":  {
+                                                      "addressCode":  "",
+                                                      "title":  "長野県白馬村北城"
+                                                  }
+                               },
+    "gsi:岩手県北上市和賀町岩崎新田国有林内":  {
+                                  "geometry":  {
+                                                   "coordinates":  [
+                                                                       141.005173,
+                                                                       39.257545
+                                                                   ],
+                                                   "type":  "Point"
+                                               },
+                                  "type":  "Feature",
+                                  "properties":  {
+                                                     "addressCode":  "",
+                                                     "title":  "岩手県北上市和賀町岩崎新田"
+                                                 }
+                              },
+    "gsi:札幌市南区定山渓937番地":  {
+                              "geometry":  {
+                                               "coordinates":  [
+                                                                   141.11644,
+                                                                   42.952518
+                                                               ],
+                                               "type":  "Point"
+                                           },
+                              "type":  "Feature",
+                              "properties":  {
+                                                 "addressCode":  "",
+                                                 "title":  "北海道札幌市南区定山渓"
+                                             }
+                          },
+    "gsi:新潟県南魚沼郡湯沢町三国202":  {
+                                "geometry":  {
+                                                 "coordinates":  [
+                                                                     138.759995,
+                                                                     36.804073
+                                                                 ],
+                                                 "type":  "Point"
+                                             },
+                                "type":  "Feature",
+                                "properties":  {
+                                                   "addressCode":  "",
+                                                   "title":  "新潟県湯沢町三国"
+                                               }
+                            },
+    "gsi:長野県下高井郡野沢温泉村大字豊郷7653番地":  {
+                                       "geometry":  {
+                                                        "coordinates":  [
+                                                                            138.461533,
+                                                                            36.921577
+                                                                        ],
+                                                        "type":  "Point"
+                                                    },
+                                       "type":  "Feature",
+                                       "properties":  {
+                                                          "addressCode":  "",
+                                                          "title":  "長野県野沢温泉村豊郷７６５３番地"
+                                                      }
+                                   },
+    "gsi:長野県北安曇郡白馬村神城22184-10":  {
+                                     "geometry":  {
+                                                      "coordinates":  [
+                                                                          137.849884,
+                                                                          36.652256
+                                                                      ],
+                                                      "type":  "Point"
+                                                  },
+                                     "type":  "Feature",
+                                     "properties":  {
+                                                        "addressCode":  "",
+                                                        "title":  "長野県白馬村神城"
+                                                    }
+                                 },
+    "gsi:長野県上田市菅平高原1223-146":  {
+                                   "geometry":  {
+                                                    "coordinates":  [
+                                                                        138.330826,
+                                                                        36.523525
+                                                                    ],
+                                                    "type":  "Point"
+                                                },
+                                   "type":  "Feature",
+                                   "properties":  {
+                                                      "addressCode":  "",
+                                                      "title":  "長野県上田市菅平高原"
+                                                  }
+                               },
+    "gsi:長野県北安曇郡白馬村神城22184-10（エスカルプラザ":  {
+                                             "geometry":  {
+                                                              "coordinates":  [
+                                                                                  137.849884,
+                                                                                  36.652256
+                                                                              ],
+                                                              "type":  "Point"
+                                                          },
+                                             "type":  "Feature",
+                                             "properties":  {
+                                                                "addressCode":  "",
+                                                                "title":  "長野県白馬村神城"
+                                                            }
+                                         },
+    "gsi:長野県下高井郡山ノ内町大字平穏7148 志賀高原総合会館98内":  {
+                                                "geometry":  {
+                                                                 "coordinates":  [
+                                                                                     138.48674,
+                                                                                     36.722801
+                                                                                 ],
+                                                                 "type":  "Point"
+                                                             },
+                                                "type":  "Feature",
+                                                "properties":  {
+                                                                   "addressCode":  "",
+                                                                   "title":  "長野県山ノ内町平穏７１４８番地"
+                                                               }
+                                            },
+    "gsi:みつまたステーション：新潟県南魚沼郡湯沢町三俣742／田代ステーション：新潟県南魚沼郡湯沢町三国1066":  null,
+    "gsi:群馬県吾妻郡草津町大字草津字白根国有林158林班":  {
+                                         "geometry":  {
+                                                          "coordinates":  [
+                                                                              138.57579,
+                                                                              36.627369
+                                                                          ],
+                                                          "type":  "Point"
+                                                      },
+                                         "type":  "Feature",
+                                         "properties":  {
+                                                            "addressCode":  "",
+                                                            "title":  "群馬県草津町草津"
+                                                        }
+                                     },
+    "gsi:兵庫県養父市丹戸字西横角909-1":  {
+                                  "geometry":  {
+                                                   "coordinates":  [
+                                                                       134.545074,
+                                                                       35.376656
+                                                                   ],
+                                                   "type":  "Point"
+                                               },
+                                  "type":  "Feature",
+                                  "properties":  {
+                                                     "addressCode":  "",
+                                                     "title":  "兵庫県養父市丹戸"
+                                                 }
+                              },
+    "gsi:北海道旭川市神居町西丘112":  {
+                               "geometry":  {
+                                                "coordinates":  [
+                                                                    142.194443,
+                                                                    43.701138
+                                                                ],
+                                                "type":  "Point"
+                                            },
+                               "type":  "Feature",
+                               "properties":  {
+                                                  "addressCode":  "",
+                                                  "title":  "北海道旭川市神居町西丘"
+                                              }
+                           },
+    "gsi:新潟県南魚沼郡湯沢町大字湯沢字茅平1039-2":  {
+                                        "geometry":  {
+                                                         "coordinates":  [
+                                                                             138.795273,
+                                                                             36.944065
+                                                                         ],
+                                                         "type":  "Point"
+                                                     },
+                                        "type":  "Feature",
+                                        "properties":  {
+                                                           "addressCode":  "",
+                                                           "title":  "新潟県湯沢町湯沢"
+                                                       }
+                                    },
+    "gsi:福井県勝山市170-70":  {
+                             "geometry":  {
+                                              "coordinates":  [
+                                                                  136.500565,
+                                                                  36.060833
+                                                              ],
+                                              "type":  "Point"
+                                          },
+                             "type":  "Feature",
+                             "properties":  {
+                                                "addressCode":  "",
+                                                "title":  "福井県勝山市"
+                                            }
+                         },
+    "gsi:岐阜県郡上市高鷲町西洞3086-1":  {
+                                  "geometry":  {
+                                                   "coordinates":  [
+                                                                       136.883667,
+                                                                       35.990242
+                                                                   ],
+                                                   "type":  "Point"
+                                               },
+                                  "type":  "Feature",
+                                  "properties":  {
+                                                     "addressCode":  "",
+                                                     "title":  "岐阜県郡上市高鷲町西洞"
+                                                 }
+                              },
+    "gsi:新潟県妙高市両善寺1966":  {
+                              "geometry":  {
+                                               "coordinates":  [
+                                                                   138.182144,
+                                                                   36.989899
+                                                               ],
+                                               "type":  "Point"
+                                           },
+                              "type":  "Feature",
+                              "properties":  {
+                                                 "addressCode":  "",
+                                                 "title":  "新潟県妙高市両善寺１９６６番地"
+                                             }
+                          },
+    "gsi:みつまたステーション：新潟県南魚沼郡湯沢町三俣742／田代ステーション：新潟県南魚沼郡湯沢町三国":  null,
+    "gsi:北海道余市郡赤井川村常盤128番地1":  {
+                                   "geometry":  {
+                                                    "coordinates":  [
+                                                                        140.952988,
+                                                                        43.090599
+                                                                    ],
+                                                    "type":  "Point"
+                                                },
+                                   "type":  "Feature",
+                                   "properties":  {
+                                                      "addressCode":  "",
+                                                      "title":  "北海道赤井川村常盤"
+                                                  }
+                               },
+    "gsi:岩手県八幡平市安比高原117":  {
+                               "geometry":  {
+                                                "coordinates":  [
+                                                                    140.978287,
+                                                                    40.004765
+                                                                ],
+                                                "type":  "Point"
+                                            },
+                               "type":  "Feature",
+                               "properties":  {
+                                                  "addressCode":  "",
+                                                  "title":  "岩手県八幡平市安比高原"
+                                              }
+                           },
+    "gsi:鳥取県西伯郡大山町大山96":  {
+                              "geometry":  {
+                                               "coordinates":  [
+                                                                   133.541641,
+                                                                   35.379429
+                                                               ],
+                                               "type":  "Point"
+                                           },
+                              "type":  "Feature",
+                              "properties":  {
+                                                 "addressCode":  "",
+                                                 "title":  "鳥取県大山町大山"
+                                             }
+                          },
+    "osm:スキージャム勝山":  {
+                         "place_id":  263691621,
+                         "licence":  "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+                         "osm_type":  "way",
+                         "osm_id":  437156217,
+                         "lat":  "36.0701883",
+                         "lon":  "136.5559197",
+                         "category":  "amenity",
+                         "type":  "parking",
+                         "place_rank":  30,
+                         "importance":  5.1925688563317578E-05,
+                         "addresstype":  "amenity",
+                         "name":  "スキージャム勝山",
+                         "display_name":  "スキージャム勝山, 法恩寺山線, 村岡町暮見, 勝山市, 福井県, 日本",
+                         "boundingbox":  [
+                                             "36.0685743",
+                                             "36.0718280",
+                                             "136.5540024",
+                                             "136.5605940"
+                                         ]
+                     },
+    "osm:かぐらスキー場":  {
+                        "place_id":  262592920,
+                        "licence":  "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+                        "osm_type":  "node",
+                        "osm_id":  6601982000,
+                        "lat":  "36.8462252",
+                        "lon":  "138.7758700",
+                        "category":  "leisure",
+                        "type":  "ski_resort",
+                        "place_rank":  30,
+                        "importance":  5.2418554970580876E-05,
+                        "addresstype":  "leisure",
+                        "name":  "かぐらスキー場 田代ステーション",
+                        "display_name":  "かぐらスキー場 田代ステーション, 湯沢町, 南魚沼郡, 新潟県, 949-6212, 日本",
+                        "boundingbox":  [
+                                            "36.8461752",
+                                            "36.8462752",
+                                            "138.7758200",
+                                            "138.7759200"
+                                        ]
+                    },
+    "gsi:群馬県利根郡片品村東小川4658-58":  {
+                                    "geometry":  {
+                                                     "coordinates":  [
+                                                                         139.328308,
+                                                                         36.807655
+                                                                     ],
+                                                     "type":  "Point"
+                                                 },
+                                    "type":  "Feature",
+                                    "properties":  {
+                                                       "addressCode":  "",
+                                                       "title":  "群馬県片品村東小川"
+                                                   }
+                                },
+    "gsi:青森市大字荒川字寒水沢1番地12":  {
+                                 "geometry":  {
+                                                  "coordinates":  [
+                                                                      140.77739,
+                                                                      40.68557
+                                                                  ],
+                                                  "type":  "Point"
+                                              },
+                                 "type":  "Feature",
+                                 "properties":  {
+                                                    "addressCode":  "",
+                                                    "title":  "青森県青森市荒川"
+                                                }
+                             },
+    "gsi:福島県耶麻郡磐梯町大字更科清水平6838-68":  {
+                                        "geometry":  {
+                                                         "coordinates":  [
+                                                                             140.024323,
+                                                                             37.568497
+                                                                         ],
+                                                         "type":  "Point"
+                                                     },
+                                        "type":  "Feature",
+                                        "properties":  {
+                                                           "addressCode":  "",
+                                                           "title":  "福島県磐梯町更科"
+                                                       }
+                                    },
+    "gsi:北海道富良野市中御料":  {
+                           "geometry":  {
+                                            "coordinates":  [
+                                                                142.366379,
+                                                                43.32127
+                                                            ],
+                                            "type":  "Point"
+                                        },
+                           "type":  "Feature",
+                           "properties":  {
+                                              "addressCode":  "",
+                                              "title":  "北海道富良野市中御料"
+                                          }
+                       },
+    "gsi:新潟県南魚沼市石打1699":  {
+                              "geometry":  {
+                                               "coordinates":  [
+                                                                   138.803482,
+                                                                   36.969105
+                                                               ],
+                                               "type":  "Point"
+                                           },
+                              "type":  "Feature",
+                              "properties":  {
+                                                 "addressCode":  "",
+                                                 "title":  "新潟県南魚沼市石打"
+                                             }
+                          },
+    "gsi:南エリア：福島県耶麻郡磐梯町大字更科清水平6838-68／北エリア：福島県耶麻郡北塩原村桧原猫魔山1163":  {
+                                                                      "geometry":  {
+                                                                                       "coordinates":  [
+                                                                                                           141.634888,
+                                                                                                           43.081894
+                                                                                                       ],
+                                                                                       "type":  "Point"
+                                                                                   },
+                                                                      "type":  "Feature",
+                                                                      "properties":  {
+                                                                                         "addressCode":  "",
+                                                                                         "title":  "北海道南幌町南"
+                                                                                     }
+                                                                  },
+    "gsi:山形市蔵王温泉土合709-1":  {
+                               "geometry":  {
+                                                "coordinates":  [
+                                                                    140.417908,
+                                                                    38.17432
+                                                                ],
+                                                "type":  "Point"
+                                            },
+                               "type":  "Feature",
+                               "properties":  {
+                                                  "addressCode":  "",
+                                                  "title":  "山形県山形市蔵王温泉"
+                                              }
+                           },
+    "gsi:北海道虻田郡倶知安町ニセコひらふ1条2丁目9番1号":  {
+                                          "geometry":  {
+                                                           "coordinates":  [
+                                                                               140.702393,
+                                                                               42.862942
+                                                                           ],
+                                                           "type":  "Point"
+                                                       },
+                                          "type":  "Feature",
+                                          "properties":  {
+                                                             "addressCode":  "",
+                                                             "title":  "北海道倶知安町ニセコひらふ一条二丁目９番１号"
+                                                         }
+                                      },
+    "gsi:秋田県仙北市田沢湖水沢温泉郷":  {
+                               "geometry":  {
+                                                "coordinates":  [
+                                                                    140.624588,
+                                                                    39.665379
+                                                                ],
+                                                "type":  "Point"
+                                            },
+                               "type":  "Feature",
+                               "properties":  {
+                                                  "addressCode":  "",
+                                                  "title":  "秋田県仙北市田沢湖岡崎"
+                                              }
+                           },
+    "gsi:新潟県南魚沼郡湯沢町三俣742":  {
+                                "geometry":  {
+                                                 "coordinates":  [
+                                                                     138.761673,
+                                                                     36.890316
+                                                                 ],
+                                                 "type":  "Point"
+                                             },
+                                "type":  "Feature",
+                                "properties":  {
+                                                   "addressCode":  "",
+                                                   "title":  "新潟県湯沢町三俣"
+                                               }
+                            },
+    "gsi:新潟県妙高市杉野沢":  {
+                          "geometry":  {
+                                           "coordinates":  [
+                                                               138.153107,
+                                                               36.858727
+                                                           ],
+                                           "type":  "Point"
+                                       },
+                          "type":  "Feature",
+                          "properties":  {
+                                             "addressCode":  "",
+                                             "title":  "新潟県妙高市杉野沢"
+                                         }
+                      },
+    "gsi:北海道勇払郡占冠村中トマム":  {
+                              "geometry":  {
+                                               "coordinates":  [
+                                                                   142.600983,
+                                                                   43.023811
+                                                               ],
+                                               "type":  "Point"
+                                           },
+                              "type":  "Feature",
+                              "properties":  {
+                                                 "addressCode":  "",
+                                                 "title":  "北海道占冠村中トマム"
+                                             }
+                          },
+    "gsi:北海道虻田郡留寿都村字泉川13番地":  {
+                                  "geometry":  {
+                                                   "coordinates":  [
+                                                                       140.916733,
+                                                                       42.747467
+                                                                   ],
+                                                   "type":  "Point"
+                                               },
+                                  "type":  "Feature",
+                                  "properties":  {
+                                                     "addressCode":  "",
+                                                     "title":  "北海道留寿都村泉川"
+                                                 }
+                              }
+}

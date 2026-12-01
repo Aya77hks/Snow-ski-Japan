@@ -1,0 +1,92 @@
+{
+  "id": "zao-onsen",
+  "name_ja": "蔵王温泉スキー場",
+  "name_en": "Zao Onsen Ski Resort (ZAO ONSEN Mountain & Snow Resort)",
+  "prefecture_ja": "山形県",
+  "area_ja": "山形市",
+  "area_en": "Yamagata City",
+  "official_url": "https://zaomountainresort.com/",
+  "address_ja": "〒990-2301 山形市蔵王温泉土合709-1",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式サイトは蔵王温泉観光協会が運営（旧 zao-spa.or.jp から zaomountainresort.com へ転送）、サイト上の名称は「蔵王温泉マウンテン＆スノーリゾート」（料金表は「蔵王温泉スキー場全山共通乗車券」表記）。2026/27シーズン料金表を掲載し、中央ゲレンデは2026年11月28・29日プレオープン、11月30日以降も中央第1ペアリフト運転と告知。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-12",
+    "close": "2027-05-05",
+    "note_ja": "予定。料金ページに「2026年12月12日オープン・スキー場開き予定」（滑走可否は積雪次第）。これに先立ち中央ゲレンデで11月28日（土）・29日（日）プレオープン、11月30日以降も中央第1ペアリフトを運転。終了日はオープン/ファイナルシーズン料金期間「4/1～5/5」から。",
+    "source": "https://zaomountainresort.com/chrage/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-17:00",
+    "note_ja": "料金ページ「運行時間は8:30～17:00」（日没・天候等で変更あり、特に上部ゲレンデのリフト終業は早まる）。スキー場ページの表示では蔵王ロープウェイ山頂線・山麓線8:30～16:00、蔵王中央ロープウェイ9:00～16:00、中央第1ペア9:00～15:30。",
+    "source": "https://zaomountainresort.com/chrage/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "17:00-21:00",
+    "note_ja": "上の台ゲレンデのみ。12/25～2/28の毎日および3/6・3/7。ナイター券大人3,000円（1～3日券・シーズン券等もナイター営業日に使用可）。",
+    "source": "https://zaomountainresort.com/chrage/"
+  },
+  "courses": {
+    "count": 12,
+    "note_ja": "スキー場ページのSLOPE MAP欄に「コース数 12コース」「ゲレンデ数 14ゲレンデ」と併記。総滑走面積127.22ha、最大滑走距離約10km。",
+    "source": "https://zaomountainresort.com/ski/"
+  },
+  "difficulty": {
+    "beginner_pct": null,
+    "intermediate_pct": null,
+    "advanced_pct": null,
+    "original_ja": "初心者と中級者向けのコースが全体の80％を占め",
+    "note_ja": "初級と中級の合計（80%）のみの記載で、3区分の内訳がないためnull。",
+    "source": "https://zaomountainresort.com/winter/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "公式サイトのスクール一覧に「蔵王スノーボードスクール」（JSBA）、スキー場ページでスキー・スノーボードのレンタル案内。コース別の滑走制限の記載なし。",
+    "source": "https://zaomountainresort.com/school/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 4800,
+    "price_max_jpy": 9000,
+    "variable": true,
+    "note_ja": "「2026／27シーズン 蔵王温泉スキー場全山共通乗車券料金表」の大人1日券。期間別料金：オープン・ファイナル（営業開始日～12/18、4/1～5/5）4,800円、スプリング（3/15～3/31）7,000円、レギュラー（12/19～12/25、1/4～1/29、3/1～3/14）8,000円、ピーク（12/26～1/3、1/30～2/28）9,000円。Web（WAmazing・アソビュー）と窓口の価格区別の記載なし。ICカード保証金の記載なし。山形県民割あり。",
+    "source": "https://zaomountainresort.com/chrage/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "東京駅からJR山形新幹線で山形駅まで約2時間30分、山形駅からバスで蔵王温泉まで約40分。",
+    "train_en": "JR Yamagata Shinkansen from Tokyo to Yamagata Station (about 2 hr 30 min), then bus to Zao Onsen (about 40 min).",
+    "car_ja": "東北自動車道で福島JCTまで約3時間、東北中央自動車道で山形上山ICまで約1時間、県道21号線で約20分。",
+    "car_en": "Tohoku Expressway to Fukushima JCT (about 3 hr), Tohoku-Chuo Expressway to Yamagata-Kaminoyama IC (about 1 hr), then Prefectural Route 21 (about 20 min).",
+    "source": "https://zaomountainresort.com/access/"
+  },
+  "elevation": {
+    "base_m": 780,
+    "top_m": 1661,
+    "source": "https://zaomountainresort.com/ski/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（ウィンター・スキー場ページ）にスキーヤー/スノーボーダー比率の記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし（スキー場ページは当日の滑走可否のみ）。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.zao-spa.or.jp/",
+    "https://zaomountainresort.com/",
+    "https://zaomountainresort.com/winter/",
+    "https://zaomountainresort.com/chrage/",
+    "https://zaomountainresort.com/ski/",
+    "https://zaomountainresort.com/school/",
+    "https://zaomountainresort.com/access/",
+    "https://zaomountainresort.com/wp-content/themes/zao-spa-mobile/images/access/train.png",
+    "https://zaomountainresort.com/wp-content/themes/zao-spa-mobile/images/access/car.png"
+  ]
+}

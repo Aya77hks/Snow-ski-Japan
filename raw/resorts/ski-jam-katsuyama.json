@@ -1,0 +1,91 @@
+{
+  "id": "ski-jam-katsuyama",
+  "name_ja": "スキージャム勝山",
+  "name_en": "Ski Jam Katsuyama",
+  "prefecture_ja": "福井県",
+  "area_ja": "勝山",
+  "area_en": "Katsuyama",
+  "official_url": "https://jamresort.jp/",
+  "address_ja": "福井県勝山市170-70",
+  "operating_2026_27": true,
+  "operating_note_ja": "【名称変更】現在の名称は「JAM福井勝山マウンテンリゾート」（公式アクセスページに「（旧）スキージャム勝山」と記載、ニュースでは「リブランド」と表現）。旧URL skijam.jp/winter/ は jamresort.jp へリダイレクト。スキー場（WHITE SEASON）は11/2～12/18休業、2026年12月19日（土）オープン予定。運営は勝山高原開発株式会社（公式ニュースのプレスリリースより）。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-12-19",
+    "close": "2027-04-04",
+    "note_ja": "リフトチケットページに「営業期間：2026年12月19日（土）～2027年4月4日（日）予定」と記載（予定）。",
+    "source": "https://jamresort.jp/activity-white/lift-ticket/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-16:30",
+    "note_ja": "リフト運行時間は平日8:30～16:30、土日祝8:00～16:30（チケット売場は平日8:00～、土日祝7:30～16:30）。シーズン初期・終盤の別時間の記載なし。",
+    "source": "https://jamresort.jp/activity-white/lift-ticket/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": null,
+    "hours": null,
+    "note_ja": "公式サイト（トップ、リフトチケット、コースガイド、施設概要、ニュース一覧、レンタル）にナイター営業の記載が見当たらず、「なし」とも明記されていないため不明扱い。",
+    "source": "https://jamresort.jp/activity-white/lift-ticket/"
+  },
+  "courses": {
+    "count": 12,
+    "note_ja": "コースガイドの「全12コース」を採用。ただし公式の概要ページ（about）には「16コース」との記載もあり、公式内で一致しない。",
+    "source": "https://jamresort.jp/activity-white/course-guide/"
+  },
+  "difficulty": {
+    "beginner_pct": 30,
+    "intermediate_pct": 40,
+    "advanced_pct": 30,
+    "original_ja": "初級 30%、中級 40%、上級 30%",
+    "note_ja": "コースガイド掲載の比率をそのまま採用。",
+    "source": "https://jamresort.jp/activity-white/course-guide/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "「全面滑走可」等の明示はないが、公式レンタルページでスノーボード（BURTON STEP ON）レンタルを案内している。",
+    "source": "https://jamresort.jp/activity-white/rental/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 4500,
+    "price_max_jpy": 6500,
+    "variable": true,
+    "note_ja": "大人1日券は日付区分別の固定料金（「変動価格」とは表記されていない）：A インアウト期間4,500円（2026/12/19～25、2027/3/29～4/4）、B 平日5,500円、C 土日祝6,200円、D 特定日6,500円（2027/1/2・3、1/9・10、2/13）。窓口・WEBの別は記載なし（別途WEB早割「最大31%OFF」を12/18まで販売）。ICカード預り金500円が別途必要（返却時返金）。",
+    "source": "https://jamresort.jp/activity-white/lift-ticket/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "東京駅から北陸新幹線で福井駅へ。福井駅からは宿泊者専用の無料送迎バス。日帰りの場合はえちぜん鉄道「勝山駅」から誰でも利用できる無料バス（要予約）を利用。公式サイトに所要時間・東京からの詳細経路の記載なし。",
+    "train_en": "Take the Hokuriku Shinkansen from Tokyo Station to Fukui Station. A free shuttle from Fukui Station is for overnight guests only; day visitors can use the free bus (reservation required) from Echizen Railway Katsuyama Station, open to anyone. The official site gives no travel times or detailed route from Tokyo.",
+    "car_ja": "中部縦貫自動車道「勝山IC」から約20分。東京からの所要時間の記載なし。",
+    "car_en": "About 20 minutes from Katsuyama IC on the Chubu-Jukan Expressway. No travel time from Tokyo is given.",
+    "source": "https://jamresort.jp/access/"
+  },
+  "elevation": {
+    "base_m": 610,
+    "top_m": 1320,
+    "source": "https://jamresort.jp/activity-white/course-guide/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイトに記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.skijam.jp/winter/",
+    "https://jamresort.jp/",
+    "https://jamresort.jp/activity-white/lift-ticket/",
+    "https://jamresort.jp/activity-white/course-guide/",
+    "https://jamresort.jp/access/",
+    "https://jamresort.jp/about/",
+    "https://jamresort.jp/activity-white/rental/",
+    "https://jamresort.jp/news/"
+  ]
+}

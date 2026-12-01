@@ -1,0 +1,92 @@
+{
+  "id": "niseko-grand-hirafu",
+  "name_ja": "ニセコ東急 グラン・ヒラフ",
+  "name_en": "Niseko Tokyu Grand Hirafu",
+  "prefecture_ja": "北海道",
+  "area_ja": "ニセコエリア（倶知安町）",
+  "area_en": "Niseko area (Kutchan)",
+  "official_url": "https://www.grand-hirafu.jp/",
+  "address_ja": "〒044-0080 北海道虻田郡倶知安町ニセコひらふ1条2丁目9番1号",
+  "operating_2026_27": true,
+  "operating_note_ja": "公式ニュース「2026-27シーズン オープン日決定のお知らせ」で2026年11月28日(土)オープンと発表。初日はエースゴンドラ・エース第3クワッド、センターコース・白樺コースで営業。",
+  "season": {
+    "season": "2026/27",
+    "open": "2026-11-28",
+    "close": "2027-05-05",
+    "note_ja": "公式発表のスキー場営業期間は2026年11月28日(土)～2027年5月5日(水)。各リフトの運行開始日は順次（積雪・コース状況により変更の可能性あり）。",
+    "source": "https://www.grand-hirafu.jp/news/2026-27-season-open/"
+  },
+  "hours": {
+    "season": "2026/27",
+    "day": "8:30-16:30",
+    "note_ja": "営業時間はリフトごとに異なる。キングゴンドラ・エースファミリークワッド・キングホリデーペアは8:30～16:30、エースゴンドラは8:30～15:30（下り最終16:00）、上部のリフトは15:00～15:30終了。2026/11/30時点のリフト運行状況ページの記載。",
+    "source": "https://www.grand-hirafu.jp/snow/status/"
+  },
+  "night": {
+    "season": "2026/27",
+    "available": true,
+    "hours": "16:00-19:00",
+    "note_ja": "ナイター期間は2026年12月12日(土)～2027年3月22日(月)。対象はエースゴンドラ、エースファミリークワッド、キングホリデーペア、キングゴンドラ（3月7日まで）。積雪・コース状況により変更の場合あり。",
+    "source": "https://www.grand-hirafu.jp/snow/maps/"
+  },
+  "courses": {
+    "count": 22,
+    "note_ja": "公式「全22コース」。最長滑走距離5.3km。",
+    "source": "https://www.grand-hirafu.jp/snow/discover/"
+  },
+  "difficulty": {
+    "beginner_pct": 41,
+    "intermediate_pct": 27,
+    "advanced_pct": 32,
+    "original_ja": "初級9・中級6・上級7（コース数）",
+    "note_ja": "公式はコース数のみ掲載。全22コースに対する割合を算出し整数に四捨五入（9/22, 6/22, 7/22）。",
+    "source": "https://www.grand-hirafu.jp/snow/discover/"
+  },
+  "snowboard_allowed": {
+    "value": true,
+    "note_ja": "ゲレンデマップページでスキー・スノーボード等の滑走可を明記。ソリ・スノーデッキ・エアボード・スノーカイト等は安全上禁止。",
+    "source": "https://www.grand-hirafu.jp/snow/maps/"
+  },
+  "lift_ticket_1day_adult": {
+    "season": "2026/27",
+    "price_jpy": 5300,
+    "price_max_jpy": 12500,
+    "variable": true,
+    "note_ja": "グラン・ヒラフ＆HANAZONO（H/H）大人(16～64歳)1日券の窓口価格。アーリー／レギュラー／ピーク／スプリング／ファイナル等の期間別固定料金（変動価格制の記載はなし）で、期間別料金表の最安・最高を記録。オンライン価格は5,000～11,800円。ニセコ全山券は窓口6,300～13,500円。オンライン券は初回購入時にキーカード代500円（返却不可）が別途必要。",
+    "source": "https://www.grand-hirafu.jp/snow/tickets/"
+  },
+  "access_from_tokyo": {
+    "train_ja": "羽田空港から新千歳空港へ空路（約1時間30分）。新千歳空港からJRで札幌駅・小樽駅を経由し倶知安駅へ、倶知安からバス約20分（タクシー約15分）。新千歳空港から合計約3時間30分。シーズン中は札幌・新千歳空港からの直行バスも運行（時刻の記載なし）。",
+    "train_en": "Fly from Haneda to New Chitose Airport (about 1 h 30 min). Take JR from New Chitose via Sapporo and Otaru to Kutchan, then a bus (about 20 min) or taxi (about 15 min) to the resort; about 3 h 30 min from New Chitose in total. Direct buses from Sapporo and New Chitose also run in the ski season (no times given).",
+    "car_ja": "札幌から札樽自動車道・道央自動車道で仁木ICへ（約40km）、国道5号で倶知安町、国道5号・道道343号でスキー場へ。札幌から高速利用で約1時間45分。新千歳空港からは国道276号（美笛峠）経由の一般道で約2時間5分。",
+    "car_en": "From Sapporo take the Sapporo-Otaru and Do-o Expressways to Niki IC (about 40 km), then Route 5 to Kutchan and Route 5 / Prefectural Road 343 to the resort; about 1 h 45 min from Sapporo. From New Chitose Airport, about 2 h 5 min on ordinary roads via Route 276 (Bifue Pass).",
+    "source": "https://www.grand-hirafu.jp/snow/access/"
+  },
+  "elevation": {
+    "base_m": 260,
+    "top_m": 1200,
+    "source": "https://www.grand-hirafu.jp/snow/discover/"
+  },
+  "skier_boarder_ratio": {
+    "value": null,
+    "note_ja": "公式サイト（魅力紹介・ゲレンデ情報ページ）に記載なし。",
+    "source": null
+  },
+  "avg_open_courses": {
+    "value": null,
+    "note_ja": "公式サイトに平均オープンコース数の記載なし。",
+    "source": null
+  },
+  "retrieved": "2026-11-30",
+  "sources": [
+    "https://www.grand-hirafu.jp/winter/",
+    "https://www.grand-hirafu.jp/news/2026-27-season-open/",
+    "https://www.grand-hirafu.jp/snow/status/",
+    "https://www.grand-hirafu.jp/snow/maps/",
+    "https://www.grand-hirafu.jp/snow/discover/",
+    "https://www.grand-hirafu.jp/snow/tickets/",
+    "https://www.grand-hirafu.jp/snow/access/",
+    "https://www.grand-hirafu.jp/snow/",
+    "https://www.grand-hirafu.jp/news/?season=winter"
+  ]
+}
